@@ -1,7 +1,7 @@
 <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 mb-4">
     {{- $image := .Get "image" -}}
     {{- if not $image -}}
-        {{- $image = printf "/tpe/portraits/%si_base.webp" (.Get "code") -}}
+        {{- $image = printf "/tpe/portraits/%si_base.webp" (lower (.Get "code")) -}}
     {{- end -}}
     <div class="card h-100 bg-faded-light">
         <div class="card-body toc">
