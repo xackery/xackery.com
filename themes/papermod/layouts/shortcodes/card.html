@@ -1,8 +1,12 @@
 <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 mb-4">
+    {{- $image := .Get "image" -}}
+    {{- if not $image -}}
+        {{- $image = printf "/tpe/portraits/%si_base.webp" (.Get "code") -}}
+    {{- end -}}
     <div class="card h-100 bg-faded-light">
         <div class="card-body toc">
             <div class="flex-container" style="display: flex; align-items: left; justify-content: left;">
-                <img src="{{ .Get "image" }}" alt="" style="flex-basis: 10%; max-width: 64px; height: 64px; align-self: left; border: 1px solid gray;">
+                <img src="{{ $image }}" alt="" loading="lazy" style="flex-basis: 10%; max-width: 64px; height: 64px; align-self: left;">
                 <div class="spacer" style="flex-basis: 20px"></div>
                 <p id="{{ .Get "name"}}" style="flex-basis:85%; align-self: center">{{ .Get "name" }}</p>
             </div>
