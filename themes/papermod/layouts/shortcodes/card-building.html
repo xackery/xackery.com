@@ -1,23 +1,45 @@
+{{- $code := .Get "code" -}}
+{{- $card := index .Site.Data.tpe.cards (upper $code) -}}
+{{- $name := .Get "name" -}}
+{{- $combat := .Get "combat" -}}
+{{- $hp := .Get "hp" -}}
+{{- $max := .Get "max" -}}
+{{- $type := .Get "type" -}}
+{{- $range := .Get "range" -}}
+{{- $resistance := .Get "resistance" -}}
+{{- $view := .Get "view" -}}
+{{- $resists := .Get "resists" -}}
+{{- with $card -}}
+    {{- if .name }}{{ $name = .name }}{{ end -}}
+    {{- $combat = .combat -}}
+    {{- $hp = .hp -}}
+    {{- $max = .max -}}
+    {{- $type = .type -}}
+    {{- $range = .range -}}
+    {{- $resistance = .resistance -}}
+    {{- $view = .view -}}
+    {{- $resists = .resists -}}
+{{- end -}}
 <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 mb-4">
     {{- $image := .Get "image" -}}
     {{- if not $image -}}
-        {{- $image = printf "/tpe/portraits/%si_base.webp" (lower (.Get "code")) -}}
+        {{- $image = printf "/tpe/portraits/%si_base.webp" (lower $code) -}}
     {{- end -}}    
     <div class="card h-100 bg-faded-light">
         <div class="card-body toc">
             <div class="flex-container" style="display: flex; align-items: left; justify-content: left;">
                 <img src="{{ $image }}" alt="" loading="lazy" style="flex-basis: 10%; max-width: 64px; height: 64px; align-self: left;">
                 <div class="spacer" style="flex-basis: 20px"></div>
-                <p id="{{ .Get "name"}}" style="flex-basis:85%; align-self: center">{{ .Get "name" }}</p>
+                <p id="{{ $name }}" style="flex-basis:85%; align-self: center">{{ $name }}</p>
             </div>
             
 
             <div class="flex-container" style="display: flex;">
                 <div class="col-md-4" style="flex-basis: 50%; max-width: 50%;">
-                    <p class="fs-6 p-01">ID: {{ .Get "code"}}</p>
+                    <p class="fs-6 p-01">ID: {{ $code }}</p>
                     <p class="fs-6 p-01">Race: {{ .Get "race" }}</p>
-                    <p class="fs-6 p-01">Combat: {{ .Get "combat" }}</p>
-                    <p class="fs-6 p-01">HP: {{ .Get "hp" }}</p>
+                    <p class="fs-6 p-01">Combat: {{ $combat }}</p>
+                    <p class="fs-6 p-01">HP: {{ $hp }}</p>
                     <p class="fs-6 p-01">Seconds To Produce: {{ .Get "secondstoproduce" }}</p>
                     <p class="fs-6 p-01">{{ .Get "description" }}</p>
                     <p class="fs-6 p-01">{{ .Get "line2" }}</p>
@@ -28,12 +50,12 @@
                 <div class="col-md-4" style="flex-basis: 50%; max-width: 50%;">
                     <p class="fs-6 p-01">Cost: {{ .Get "cost" }}</p>
                     <p class="fs-6 p-01">Hotkey: {{ .Get "hkey" }}</p>
-                    <p class="fs-6 p-01">Damage: {{ if .Get "min"}}{{ .Get "min" }}-{{ .Get "max"}} {{ .Get "type" }}{{else}}None{{end}}</p>
-                    <p class="fs-6 p-01">Resistance: {{ .Get "resistance" }}</p>
-                    <p class="fs-6 p-01">View: {{ .Get "view" }}</p>
-                    <p class="fs-6 p-01">Resists: {{ .Get "resists" }}</p>
+                    <p class="fs-6 p-01">Damage: {{ if $max }}{{ $max }} {{ $type }}{{ else }}None{{ end }}</p>
+                    <p class="fs-6 p-01">Resistance: {{ $resistance }}</p>
+                    <p class="fs-6 p-01">View: {{ $view }}</p>
+                    <p class="fs-6 p-01">Resists: {{ $resists }}</p>
                     <p> -- advanced --</p>
-                    <p class="fs-6 p-01">Used By: {{ if .Inner }}{{ .Inner }}{{else}}None{{ end}}</p>
+                    <p class="fs-6 p-01">Used By: {{ if .Inner }}{{ .Inner }}{{ else }}None{{ end }}</p>
                 </div>
             </div>
         </div>

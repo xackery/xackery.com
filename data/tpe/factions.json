@@ -1,0 +1,6556 @@
+{
+  "alfheim": {
+    "slug": "alfheim",
+    "name": "Alfheim, the Lost Valley",
+    "race": "Barbarian",
+    "source": "F:\\games\\tpe\\Factions\\Barbarian\\alfheim.xml",
+    "units": [
+      {
+        "code": "AADC",
+        "source": "multi"
+      },
+      {
+        "code": "AAPH",
+        "source": "registered"
+      },
+      {
+        "code": "ABBX",
+        "source": "race"
+      },
+      {
+        "code": "ABCX",
+        "source": "race"
+      },
+      {
+        "code": "ABDX",
+        "source": "race"
+      },
+      {
+        "code": "ABEX",
+        "source": "race"
+      },
+      {
+        "code": "ABGG",
+        "source": "race"
+      },
+      {
+        "code": "ABGX",
+        "source": "race"
+      },
+      {
+        "code": "ABIX",
+        "source": "race"
+      },
+      {
+        "code": "ABMX",
+        "source": "race"
+      },
+      {
+        "code": "ABSG",
+        "source": "race"
+      },
+      {
+        "code": "AHBX",
+        "source": "registered"
+      },
+      {
+        "code": "AHIX",
+        "source": "registered"
+      },
+      {
+        "code": "APMX",
+        "source": "registered"
+      },
+      {
+        "code": "ATBX",
+        "source": "race"
+      },
+      {
+        "code": "AWFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACA",
+        "source": "race"
+      },
+      {
+        "code": "BACL",
+        "source": "race"
+      },
+      {
+        "code": "BBK0",
+        "source": "race"
+      },
+      {
+        "code": "BBK1",
+        "source": "race"
+      },
+      {
+        "code": "BKB0",
+        "source": "race"
+      },
+      {
+        "code": "BKB1",
+        "source": "race"
+      },
+      {
+        "code": "BKB2",
+        "source": "race"
+      },
+      {
+        "code": "BKB3",
+        "source": "race"
+      },
+      {
+        "code": "BKB4",
+        "source": "race"
+      },
+      {
+        "code": "BPAT",
+        "source": "race"
+      },
+      {
+        "code": "BPCO",
+        "source": "race"
+      },
+      {
+        "code": "BPHU",
+        "source": "race"
+      },
+      {
+        "code": "BPMI",
+        "source": "race"
+      },
+      {
+        "code": "BPST",
+        "source": "race"
+      },
+      {
+        "code": "BPSW",
+        "source": "race"
+      }
+    ]
+  },
+  "archanon": {
+    "slug": "archanon",
+    "name": "Archanon",
+    "race": "Dark Elf",
+    "source": "F:\\games\\tpe\\Factions\\DarkElf\\archanon.xml",
+    "units": [],
+    "buildings": []
+  },
+  "bartonia": {
+    "slug": "bartonia",
+    "name": "Crownsmen of Bartonia",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\crownsmen_of_bartonia.xml",
+    "units": [
+      {
+        "code": "AARI",
+        "source": "registered"
+      },
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "race"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "brokensword": {
+    "slug": "brokensword",
+    "name": "Order of the Broken Sword",
+    "race": "Minotaur",
+    "source": "F:\\games\\tpe\\Factions\\Minotaur\\order_of_the_broken_sword.xml",
+    "units": [
+      {
+        "code": "AABP",
+        "source": "registered"
+      },
+      {
+        "code": "AADN",
+        "source": "multi"
+      },
+      {
+        "code": "AAUP",
+        "source": "registered"
+      },
+      {
+        "code": "AGNO",
+        "source": "race"
+      },
+      {
+        "code": "AMGS",
+        "source": "race"
+      },
+      {
+        "code": "AMGX",
+        "source": "race"
+      },
+      {
+        "code": "AMIX",
+        "source": "race"
+      },
+      {
+        "code": "AMJX",
+        "source": "race"
+      },
+      {
+        "code": "AMLX",
+        "source": "race"
+      },
+      {
+        "code": "AMMX",
+        "source": "race"
+      },
+      {
+        "code": "AMNX",
+        "source": "race"
+      },
+      {
+        "code": "AMSW",
+        "source": "race"
+      },
+      {
+        "code": "AOXX",
+        "source": "race"
+      },
+      {
+        "code": "APCB",
+        "source": "race"
+      },
+      {
+        "code": "ATMX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPN",
+        "source": "race"
+      },
+      {
+        "code": "BKH0",
+        "source": "race"
+      },
+      {
+        "code": "BKH1",
+        "source": "race"
+      },
+      {
+        "code": "BKH2",
+        "source": "race"
+      },
+      {
+        "code": "BKH3",
+        "source": "race"
+      },
+      {
+        "code": "BKH4",
+        "source": "race"
+      },
+      {
+        "code": "BPAR",
+        "source": "race"
+      },
+      {
+        "code": "BPDA",
+        "source": "race"
+      },
+      {
+        "code": "BPHG",
+        "source": "race"
+      },
+      {
+        "code": "BPIN",
+        "source": "race"
+      },
+      {
+        "code": "BPIW",
+        "source": "race"
+      },
+      {
+        "code": "BPLO",
+        "source": "race"
+      },
+      {
+        "code": "BPPD",
+        "source": "race"
+      },
+      {
+        "code": "BPSH",
+        "source": "race"
+      }
+    ]
+  },
+  "cruxsiria": {
+    "slug": "cruxsiria",
+    "name": "Order of Crux Siria",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\order_of_crux_siria.xml",
+    "units": [
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "multi"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "race"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "darkmyr": {
+    "slug": "darkmyr",
+    "name": "Orcs of Darkmyr",
+    "race": "Orc",
+    "source": "F:\\games\\tpe\\Factions\\Orc\\orcsofdarkmyr.xml",
+    "units": [
+      {
+        "code": "AARI",
+        "source": "registered"
+      },
+      {
+        "code": "ABGG",
+        "source": "registered"
+      },
+      {
+        "code": "AOBX",
+        "source": "race"
+      },
+      {
+        "code": "AOCX",
+        "source": "race"
+      },
+      {
+        "code": "AOGM",
+        "source": "race"
+      },
+      {
+        "code": "AOGX",
+        "source": "race"
+      },
+      {
+        "code": "AOGY",
+        "source": "race"
+      },
+      {
+        "code": "AOIX",
+        "source": "race"
+      },
+      {
+        "code": "AOJX",
+        "source": "race"
+      },
+      {
+        "code": "AOKX",
+        "source": "race"
+      },
+      {
+        "code": "AOMX",
+        "source": "race"
+      },
+      {
+        "code": "AONX",
+        "source": "race"
+      },
+      {
+        "code": "AOOR",
+        "source": "race"
+      },
+      {
+        "code": "AOOX",
+        "source": "race"
+      },
+      {
+        "code": "AOSX",
+        "source": "race"
+      },
+      {
+        "code": "ASBA",
+        "source": "registered"
+      },
+      {
+        "code": "ATOX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABP",
+        "source": "race"
+      },
+      {
+        "code": "BABY",
+        "source": "race"
+      },
+      {
+        "code": "BAGT",
+        "source": "race"
+      },
+      {
+        "code": "BASM",
+        "source": "race"
+      },
+      {
+        "code": "BKO0",
+        "source": "race"
+      },
+      {
+        "code": "BKO1",
+        "source": "race"
+      },
+      {
+        "code": "BKO2",
+        "source": "race"
+      },
+      {
+        "code": "BKO3",
+        "source": "race"
+      },
+      {
+        "code": "BKO4",
+        "source": "race"
+      },
+      {
+        "code": "BOWS",
+        "source": "race"
+      },
+      {
+        "code": "BPOH",
+        "source": "race"
+      },
+      {
+        "code": "BSVP",
+        "source": "race"
+      },
+      {
+        "code": "BWTP",
+        "source": "race"
+      }
+    ]
+  },
+  "darkpath": {
+    "slug": "darkpath",
+    "name": "The Dark Path",
+    "race": "Daemon",
+    "source": "F:\\games\\tpe\\Factions\\Daemon\\thedarkpath.xml",
+    "units": [
+      {
+        "code": "AABA",
+        "source": "registered"
+      },
+      {
+        "code": "AADE",
+        "source": "race"
+      },
+      {
+        "code": "AAIM",
+        "source": "race"
+      },
+      {
+        "code": "ADID",
+        "source": "race"
+      },
+      {
+        "code": "AHBX",
+        "source": "registered"
+      },
+      {
+        "code": "APCD",
+        "source": "race"
+      },
+      {
+        "code": "ARIF",
+        "source": "race"
+      },
+      {
+        "code": "ATVX",
+        "source": "race"
+      },
+      {
+        "code": "AVBX",
+        "source": "race"
+      },
+      {
+        "code": "AVCX",
+        "source": "race"
+      },
+      {
+        "code": "AVDX",
+        "source": "race"
+      },
+      {
+        "code": "AVGX",
+        "source": "race"
+      },
+      {
+        "code": "AVHH",
+        "source": "race"
+      },
+      {
+        "code": "AVIX",
+        "source": "race"
+      },
+      {
+        "code": "AVJX",
+        "source": "race"
+      },
+      {
+        "code": "AVPH",
+        "source": "race"
+      },
+      {
+        "code": "AVSC",
+        "source": "race"
+      },
+      {
+        "code": "AVSN",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPI",
+        "source": "race"
+      },
+      {
+        "code": "BAS0",
+        "source": "race"
+      },
+      {
+        "code": "BAS1",
+        "source": "race"
+      },
+      {
+        "code": "BAS2",
+        "source": "race"
+      },
+      {
+        "code": "BATD",
+        "source": "registered"
+      },
+      {
+        "code": "BKS0",
+        "source": "race"
+      },
+      {
+        "code": "BKS1",
+        "source": "race"
+      },
+      {
+        "code": "BKS2",
+        "source": "race"
+      },
+      {
+        "code": "BKS3",
+        "source": "race"
+      },
+      {
+        "code": "BKS4",
+        "source": "race"
+      },
+      {
+        "code": "BKV0",
+        "source": "race"
+      },
+      {
+        "code": "BKV1",
+        "source": "race"
+      },
+      {
+        "code": "BKV2",
+        "source": "race"
+      },
+      {
+        "code": "BKV3",
+        "source": "race"
+      },
+      {
+        "code": "BKV4",
+        "source": "race"
+      },
+      {
+        "code": "BPCS",
+        "source": "race"
+      },
+      {
+        "code": "BPGA",
+        "source": "race"
+      },
+      {
+        "code": "BPPO",
+        "source": "race"
+      },
+      {
+        "code": "BWL0",
+        "source": "race"
+      },
+      {
+        "code": "BWL1",
+        "source": "race"
+      }
+    ]
+  },
+  "daros": {
+    "slug": "daros",
+    "name": "Hunters of Daros",
+    "race": "Barbarian",
+    "source": "F:\\games\\tpe\\Factions\\Barbarian\\hunters_of_daros.xml",
+    "units": [
+      {
+        "code": "ABBX",
+        "source": "race"
+      },
+      {
+        "code": "ABCX",
+        "source": "race"
+      },
+      {
+        "code": "ABDX",
+        "source": "race"
+      },
+      {
+        "code": "ABEX",
+        "source": "race"
+      },
+      {
+        "code": "ABGG",
+        "source": "race"
+      },
+      {
+        "code": "ABGX",
+        "source": "race"
+      },
+      {
+        "code": "ABIX",
+        "source": "race"
+      },
+      {
+        "code": "ABMX",
+        "source": "race"
+      },
+      {
+        "code": "ABSG",
+        "source": "race"
+      },
+      {
+        "code": "ATBX",
+        "source": "race"
+      },
+      {
+        "code": "AWFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACA",
+        "source": "race"
+      },
+      {
+        "code": "BACL",
+        "source": "race"
+      },
+      {
+        "code": "BBK0",
+        "source": "race"
+      },
+      {
+        "code": "BBK1",
+        "source": "race"
+      },
+      {
+        "code": "BKB0",
+        "source": "race"
+      },
+      {
+        "code": "BKB1",
+        "source": "race"
+      },
+      {
+        "code": "BKB2",
+        "source": "race"
+      },
+      {
+        "code": "BKB3",
+        "source": "race"
+      },
+      {
+        "code": "BKB4",
+        "source": "race"
+      },
+      {
+        "code": "BPAT",
+        "source": "race"
+      },
+      {
+        "code": "BPCO",
+        "source": "race"
+      },
+      {
+        "code": "BPHU",
+        "source": "race"
+      },
+      {
+        "code": "BPMI",
+        "source": "race"
+      },
+      {
+        "code": "BPST",
+        "source": "race"
+      },
+      {
+        "code": "BPSW",
+        "source": "race"
+      }
+    ]
+  },
+  "diraqine": {
+    "slug": "diraqine",
+    "name": "Diraqine Empire",
+    "race": "Empire",
+    "source": "F:\\games\\tpe\\Factions\\Empire\\diraqineempire.xml",
+    "units": [
+      {
+        "code": "AHCX",
+        "source": "race"
+      },
+      {
+        "code": "AHGB",
+        "source": "multi"
+      },
+      {
+        "code": "AHGI",
+        "source": "race"
+      },
+      {
+        "code": "AHGR",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "multi"
+      },
+      {
+        "code": "AHHS",
+        "source": "race"
+      },
+      {
+        "code": "AHIX",
+        "source": "race"
+      },
+      {
+        "code": "AHJX",
+        "source": "race"
+      },
+      {
+        "code": "AHMX",
+        "source": "race"
+      },
+      {
+        "code": "APDX",
+        "source": "race"
+      },
+      {
+        "code": "APGX",
+        "source": "race"
+      },
+      {
+        "code": "ATPX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABA",
+        "source": "race"
+      },
+      {
+        "code": "BABN",
+        "source": "race"
+      },
+      {
+        "code": "BEEF",
+        "source": "race"
+      },
+      {
+        "code": "BKP0",
+        "source": "race"
+      },
+      {
+        "code": "BKP1",
+        "source": "race"
+      },
+      {
+        "code": "BKP2",
+        "source": "race"
+      },
+      {
+        "code": "BKP3",
+        "source": "race"
+      },
+      {
+        "code": "BKP4",
+        "source": "race"
+      },
+      {
+        "code": "BPAC",
+        "source": "race"
+      },
+      {
+        "code": "BPBS",
+        "source": "race"
+      },
+      {
+        "code": "BPEM",
+        "source": "race"
+      },
+      {
+        "code": "BPGR",
+        "source": "race"
+      },
+      {
+        "code": "BPLI",
+        "source": "race"
+      },
+      {
+        "code": "BPQM",
+        "source": "race"
+      },
+      {
+        "code": "BPWC",
+        "source": "race"
+      }
+    ]
+  },
+  "doomwood": {
+    "slug": "doomwood",
+    "name": "Doomwood, The Dark Forest",
+    "race": "Dark Elf",
+    "source": "F:\\games\\tpe\\Factions\\DarkElf\\doomwood.xml",
+    "units": [],
+    "buildings": []
+  },
+  "dragonslayers": {
+    "slug": "dragonslayers",
+    "name": "Dragonslayers of Northern Reach",
+    "race": "Barbarian",
+    "source": "F:\\games\\tpe\\Factions\\Barbarian\\dragonslayers_of_northern_reach.xml",
+    "units": [
+      {
+        "code": "AADW",
+        "source": "multi"
+      },
+      {
+        "code": "AAIB",
+        "source": "registered"
+      },
+      {
+        "code": "ABBX",
+        "source": "race"
+      },
+      {
+        "code": "ABCX",
+        "source": "race"
+      },
+      {
+        "code": "ABDX",
+        "source": "race"
+      },
+      {
+        "code": "ABEX",
+        "source": "race"
+      },
+      {
+        "code": "ABGG",
+        "source": "race"
+      },
+      {
+        "code": "ABGX",
+        "source": "race"
+      },
+      {
+        "code": "ABIX",
+        "source": "race"
+      },
+      {
+        "code": "ABMX",
+        "source": "race"
+      },
+      {
+        "code": "ABSG",
+        "source": "race"
+      },
+      {
+        "code": "ATBX",
+        "source": "race"
+      },
+      {
+        "code": "AWFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACA",
+        "source": "race"
+      },
+      {
+        "code": "BACL",
+        "source": "race"
+      },
+      {
+        "code": "BBK0",
+        "source": "race"
+      },
+      {
+        "code": "BBK1",
+        "source": "race"
+      },
+      {
+        "code": "BKB0",
+        "source": "race"
+      },
+      {
+        "code": "BKB1",
+        "source": "race"
+      },
+      {
+        "code": "BKB2",
+        "source": "race"
+      },
+      {
+        "code": "BKB3",
+        "source": "race"
+      },
+      {
+        "code": "BKB4",
+        "source": "race"
+      },
+      {
+        "code": "BPAT",
+        "source": "race"
+      },
+      {
+        "code": "BPCO",
+        "source": "race"
+      },
+      {
+        "code": "BPHU",
+        "source": "race"
+      },
+      {
+        "code": "BPMI",
+        "source": "race"
+      },
+      {
+        "code": "BPST",
+        "source": "race"
+      },
+      {
+        "code": "BPSW",
+        "source": "race"
+      }
+    ]
+  },
+  "drakdum": {
+    "slug": "drakdum",
+    "name": "Drak-Dum, the Dragon Fortress",
+    "race": "Dwarf",
+    "source": "F:\\games\\tpe\\Factions\\Dwarf\\drak_dum_the_dragon_fortress.xml",
+    "units": [
+      {
+        "code": "ADBX",
+        "source": "race"
+      },
+      {
+        "code": "ADGX",
+        "source": "race"
+      },
+      {
+        "code": "ADI2",
+        "source": "race"
+      },
+      {
+        "code": "ADIA",
+        "source": "race"
+      },
+      {
+        "code": "ADIX",
+        "source": "race"
+      },
+      {
+        "code": "ADJX",
+        "source": "race"
+      },
+      {
+        "code": "ADLX",
+        "source": "race"
+      },
+      {
+        "code": "ADMA",
+        "source": "race"
+      },
+      {
+        "code": "ADOX",
+        "source": "race"
+      },
+      {
+        "code": "ADSX",
+        "source": "race"
+      },
+      {
+        "code": "ADTS",
+        "source": "race"
+      },
+      {
+        "code": "ATDX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAAR",
+        "source": "race"
+      },
+      {
+        "code": "BKD0",
+        "source": "race"
+      },
+      {
+        "code": "BKD1",
+        "source": "race"
+      },
+      {
+        "code": "BKD2",
+        "source": "race"
+      },
+      {
+        "code": "BKD3",
+        "source": "race"
+      },
+      {
+        "code": "BKD4",
+        "source": "race"
+      },
+      {
+        "code": "BPBR",
+        "source": "race"
+      },
+      {
+        "code": "BPCL",
+        "source": "race"
+      },
+      {
+        "code": "BPFO",
+        "source": "race"
+      },
+      {
+        "code": "BPTP",
+        "source": "race"
+      },
+      {
+        "code": "BPWS",
+        "source": "race"
+      }
+    ]
+  },
+  "duernoth": {
+    "slug": "duernoth",
+    "name": "Holy City of Duernoth",
+    "race": "Dwarf",
+    "source": "F:\\games\\tpe\\Factions\\Dwarf\\holy_city_of_duernoth.xml",
+    "units": [
+      {
+        "code": "AADC",
+        "source": "multi"
+      },
+      {
+        "code": "ACHX",
+        "source": "registered"
+      },
+      {
+        "code": "ADBX",
+        "source": "race"
+      },
+      {
+        "code": "ADGX",
+        "source": "race"
+      },
+      {
+        "code": "ADI2",
+        "source": "race"
+      },
+      {
+        "code": "ADIA",
+        "source": "race"
+      },
+      {
+        "code": "ADIX",
+        "source": "race"
+      },
+      {
+        "code": "ADJX",
+        "source": "race"
+      },
+      {
+        "code": "ADLX",
+        "source": "race"
+      },
+      {
+        "code": "ADMA",
+        "source": "race"
+      },
+      {
+        "code": "ADOX",
+        "source": "race"
+      },
+      {
+        "code": "ADSX",
+        "source": "multi"
+      },
+      {
+        "code": "ADTS",
+        "source": "registered"
+      },
+      {
+        "code": "ATDX",
+        "source": "multi"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAAR",
+        "source": "race"
+      },
+      {
+        "code": "BKD0",
+        "source": "race"
+      },
+      {
+        "code": "BKD1",
+        "source": "race"
+      },
+      {
+        "code": "BKD2",
+        "source": "race"
+      },
+      {
+        "code": "BKD3",
+        "source": "race"
+      },
+      {
+        "code": "BKD4",
+        "source": "race"
+      },
+      {
+        "code": "BPBR",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "registered"
+      },
+      {
+        "code": "BPCL",
+        "source": "race"
+      },
+      {
+        "code": "BPFO",
+        "source": "race"
+      },
+      {
+        "code": "BPTP",
+        "source": "race"
+      },
+      {
+        "code": "BPWS",
+        "source": "race"
+      }
+    ]
+  },
+  "ehlariel": {
+    "slug": "ehlariel",
+    "name": "Ehlariel, Citadel of Ice",
+    "race": "High Elf",
+    "source": "F:\\games\\tpe\\Factions\\HighElf\\ehlariel.xml",
+    "units": [],
+    "buildings": []
+  },
+  "elenia": {
+    "slug": "elenia",
+    "name": "Longbowmen of Elenia",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\longbowmen_of_elenia.xml",
+    "units": [
+      {
+        "code": "AADG",
+        "source": "multi"
+      },
+      {
+        "code": "AARI",
+        "source": "registered"
+      },
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "race"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "famra": {
+    "slug": "famra",
+    "name": "Famra, the Mouth of Hunger",
+    "race": "Swarm",
+    "source": "F:\\games\\tpe\\Factions\\Swarm\\famrathemouthofhunger.xml",
+    "units": [
+      {
+        "code": "AMWA",
+        "source": "race"
+      },
+      {
+        "code": "APCA",
+        "source": "race"
+      },
+      {
+        "code": "APCK",
+        "source": "race"
+      },
+      {
+        "code": "ARBX",
+        "source": "race"
+      },
+      {
+        "code": "ARCX",
+        "source": "race"
+      },
+      {
+        "code": "ARDD",
+        "source": "race"
+      },
+      {
+        "code": "ARDE",
+        "source": "race"
+      },
+      {
+        "code": "ARG2",
+        "source": "race"
+      },
+      {
+        "code": "ARG3",
+        "source": "race"
+      },
+      {
+        "code": "ARGX",
+        "source": "race"
+      },
+      {
+        "code": "ARIX",
+        "source": "race"
+      },
+      {
+        "code": "ARJX",
+        "source": "race"
+      },
+      {
+        "code": "ARMM",
+        "source": "race"
+      },
+      {
+        "code": "ARMX",
+        "source": "race"
+      },
+      {
+        "code": "ARQA",
+        "source": "race"
+      },
+      {
+        "code": "ARXX",
+        "source": "race"
+      },
+      {
+        "code": "ATRX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABC",
+        "source": "race"
+      },
+      {
+        "code": "BAH0",
+        "source": "race"
+      },
+      {
+        "code": "BAH1",
+        "source": "race"
+      },
+      {
+        "code": "BAH2",
+        "source": "race"
+      },
+      {
+        "code": "BAH3",
+        "source": "race"
+      },
+      {
+        "code": "BAH4",
+        "source": "race"
+      },
+      {
+        "code": "BKR0",
+        "source": "race"
+      },
+      {
+        "code": "BKR1",
+        "source": "race"
+      },
+      {
+        "code": "BKR2",
+        "source": "race"
+      },
+      {
+        "code": "BKR3",
+        "source": "race"
+      },
+      {
+        "code": "BKR4",
+        "source": "race"
+      },
+      {
+        "code": "BPEC",
+        "source": "race"
+      },
+      {
+        "code": "BPSK",
+        "source": "race"
+      },
+      {
+        "code": "BPSQ",
+        "source": "race"
+      },
+      {
+        "code": "BPWA",
+        "source": "race"
+      },
+      {
+        "code": "BSDV",
+        "source": "race"
+      }
+    ]
+  },
+  "fertilum": {
+    "slug": "fertilum",
+    "name": "The Fertilum Sect",
+    "race": "Swarm",
+    "source": "F:\\games\\tpe\\Factions\\Swarm\\fertilum.xml",
+    "units": [
+      {
+        "code": "AADN",
+        "source": "multi"
+      },
+      {
+        "code": "AMWA",
+        "source": "race"
+      },
+      {
+        "code": "APCA",
+        "source": "race"
+      },
+      {
+        "code": "APCK",
+        "source": "race"
+      },
+      {
+        "code": "ARBX",
+        "source": "race"
+      },
+      {
+        "code": "ARCX",
+        "source": "race"
+      },
+      {
+        "code": "ARDD",
+        "source": "race"
+      },
+      {
+        "code": "ARDE",
+        "source": "race"
+      },
+      {
+        "code": "ARG2",
+        "source": "race"
+      },
+      {
+        "code": "ARG3",
+        "source": "registered"
+      },
+      {
+        "code": "ARGX",
+        "source": "race"
+      },
+      {
+        "code": "ARIX",
+        "source": "race"
+      },
+      {
+        "code": "ARJX",
+        "source": "race"
+      },
+      {
+        "code": "ARMM",
+        "source": "race"
+      },
+      {
+        "code": "ARMX",
+        "source": "race"
+      },
+      {
+        "code": "ARQA",
+        "source": "race"
+      },
+      {
+        "code": "ARXX",
+        "source": "race"
+      },
+      {
+        "code": "ATRX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABC",
+        "source": "race"
+      },
+      {
+        "code": "BAH0",
+        "source": "race"
+      },
+      {
+        "code": "BAH1",
+        "source": "race"
+      },
+      {
+        "code": "BAH2",
+        "source": "race"
+      },
+      {
+        "code": "BAH3",
+        "source": "race"
+      },
+      {
+        "code": "BAH4",
+        "source": "race"
+      },
+      {
+        "code": "BKR0",
+        "source": "race"
+      },
+      {
+        "code": "BKR1",
+        "source": "race"
+      },
+      {
+        "code": "BKR2",
+        "source": "race"
+      },
+      {
+        "code": "BKR3",
+        "source": "race"
+      },
+      {
+        "code": "BKR4",
+        "source": "race"
+      },
+      {
+        "code": "BPEC",
+        "source": "race"
+      },
+      {
+        "code": "BPSK",
+        "source": "race"
+      },
+      {
+        "code": "BPSQ",
+        "source": "race"
+      },
+      {
+        "code": "BPWA",
+        "source": "race"
+      },
+      {
+        "code": "BSDV",
+        "source": "race"
+      }
+    ]
+  },
+  "gharedlun": {
+    "slug": "gharedlun",
+    "name": "Gharedlun, Garden of the Dead",
+    "race": "Undead",
+    "source": "F:\\games\\tpe\\Factions\\Undead\\gharedlun_garden_of_the_dead.xml",
+    "units": [
+      {
+        "code": "AADC",
+        "source": "multi"
+      },
+      {
+        "code": "AGPC",
+        "source": "registered"
+      },
+      {
+        "code": "ASBA",
+        "source": "registered"
+      },
+      {
+        "code": "ASCA",
+        "source": "registered"
+      },
+      {
+        "code": "ASPR",
+        "source": "race"
+      },
+      {
+        "code": "ATUX",
+        "source": "race"
+      },
+      {
+        "code": "AUAX",
+        "source": "race"
+      },
+      {
+        "code": "AUBX",
+        "source": "race"
+      },
+      {
+        "code": "AUCX",
+        "source": "race"
+      },
+      {
+        "code": "AUGX",
+        "source": "race"
+      },
+      {
+        "code": "AUIX",
+        "source": "race"
+      },
+      {
+        "code": "AUJX",
+        "source": "race"
+      },
+      {
+        "code": "AUKG",
+        "source": "race"
+      },
+      {
+        "code": "AUKX",
+        "source": "race"
+      },
+      {
+        "code": "AULX",
+        "source": "race"
+      },
+      {
+        "code": "AUMX",
+        "source": "race"
+      },
+      {
+        "code": "AUNX",
+        "source": "race"
+      },
+      {
+        "code": "AUXX",
+        "source": "race"
+      },
+      {
+        "code": "AWK2",
+        "source": "registered"
+      },
+      {
+        "code": "AXXX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACE",
+        "source": "race"
+      },
+      {
+        "code": "BAGR",
+        "source": "race"
+      },
+      {
+        "code": "BAGY",
+        "source": "race"
+      },
+      {
+        "code": "BKC0",
+        "source": "registered"
+      },
+      {
+        "code": "BKC1",
+        "source": "multi"
+      },
+      {
+        "code": "BKC2",
+        "source": "multi"
+      },
+      {
+        "code": "BKC3",
+        "source": "multi"
+      },
+      {
+        "code": "BKC4",
+        "source": "multi"
+      },
+      {
+        "code": "BKN0",
+        "source": "race"
+      },
+      {
+        "code": "BKN1",
+        "source": "race"
+      },
+      {
+        "code": "BKN2",
+        "source": "race"
+      },
+      {
+        "code": "BKN3",
+        "source": "race"
+      },
+      {
+        "code": "BKN4",
+        "source": "race"
+      },
+      {
+        "code": "BKU0",
+        "source": "race"
+      },
+      {
+        "code": "BKU1",
+        "source": "race"
+      },
+      {
+        "code": "BKU2",
+        "source": "race"
+      },
+      {
+        "code": "BKU3",
+        "source": "race"
+      },
+      {
+        "code": "BKU4",
+        "source": "race"
+      },
+      {
+        "code": "BNCR",
+        "source": "race"
+      },
+      {
+        "code": "BPAS",
+        "source": "race"
+      },
+      {
+        "code": "BPBA",
+        "source": "race"
+      },
+      {
+        "code": "BPBL",
+        "source": "race"
+      },
+      {
+        "code": "BPCC",
+        "source": "race"
+      },
+      {
+        "code": "BPCG",
+        "source": "race"
+      },
+      {
+        "code": "BPDM",
+        "source": "race"
+      },
+      {
+        "code": "BPGS",
+        "source": "race"
+      },
+      {
+        "code": "BPHT",
+        "source": "registered"
+      },
+      {
+        "code": "BPLD",
+        "source": "race"
+      },
+      {
+        "code": "BPLL",
+        "source": "race"
+      },
+      {
+        "code": "BPML",
+        "source": "race"
+      },
+      {
+        "code": "BWTI",
+        "source": "multi"
+      }
+    ]
+  },
+  "gildine": {
+    "slug": "gildine",
+    "name": "The League of Gildine Merchants",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\the_league_of_gildine_merchants.xml",
+    "units": [
+      {
+        "code": "AADW",
+        "source": "multi"
+      },
+      {
+        "code": "AARI",
+        "source": "registered"
+      },
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "race"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "goblinmountain": {
+    "slug": "goblinmountain",
+    "name": "Goblin Mountain",
+    "race": "Orc",
+    "source": "F:\\games\\tpe\\Factions\\Orc\\goblin_mountain.xml",
+    "units": [
+      {
+        "code": "AADG",
+        "source": "multi"
+      },
+      {
+        "code": "AAWY",
+        "source": "registered"
+      },
+      {
+        "code": "AOBX",
+        "source": "race"
+      },
+      {
+        "code": "AOCX",
+        "source": "race"
+      },
+      {
+        "code": "AOGM",
+        "source": "race"
+      },
+      {
+        "code": "AOGX",
+        "source": "race"
+      },
+      {
+        "code": "AOGY",
+        "source": "race"
+      },
+      {
+        "code": "AOIX",
+        "source": "race"
+      },
+      {
+        "code": "AOJX",
+        "source": "race"
+      },
+      {
+        "code": "AOKX",
+        "source": "race"
+      },
+      {
+        "code": "AOMX",
+        "source": "race"
+      },
+      {
+        "code": "AONX",
+        "source": "race"
+      },
+      {
+        "code": "AOOR",
+        "source": "race"
+      },
+      {
+        "code": "AOOX",
+        "source": "race"
+      },
+      {
+        "code": "AOSX",
+        "source": "race"
+      },
+      {
+        "code": "ATOX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABP",
+        "source": "race"
+      },
+      {
+        "code": "BABY",
+        "source": "race"
+      },
+      {
+        "code": "BAGT",
+        "source": "race"
+      },
+      {
+        "code": "BASM",
+        "source": "race"
+      },
+      {
+        "code": "BKO0",
+        "source": "race"
+      },
+      {
+        "code": "BKO1",
+        "source": "race"
+      },
+      {
+        "code": "BKO2",
+        "source": "race"
+      },
+      {
+        "code": "BKO3",
+        "source": "race"
+      },
+      {
+        "code": "BKO4",
+        "source": "race"
+      },
+      {
+        "code": "BOWS",
+        "source": "race"
+      },
+      {
+        "code": "BPOH",
+        "source": "race"
+      },
+      {
+        "code": "BSVP",
+        "source": "race"
+      },
+      {
+        "code": "BWTP",
+        "source": "race"
+      }
+    ]
+  },
+  "goldor": {
+    "slug": "goldor",
+    "name": "Merchant State of Goldor",
+    "race": "Empire",
+    "source": "F:\\games\\tpe\\Factions\\Empire\\goldor.xml",
+    "units": [
+      {
+        "code": "AADR",
+        "source": "multi"
+      },
+      {
+        "code": "AHCX",
+        "source": "race"
+      },
+      {
+        "code": "AHGB",
+        "source": "multi"
+      },
+      {
+        "code": "AHGI",
+        "source": "race"
+      },
+      {
+        "code": "AHGR",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "race"
+      },
+      {
+        "code": "AHHS",
+        "source": "race"
+      },
+      {
+        "code": "AHIX",
+        "source": "race"
+      },
+      {
+        "code": "AHJX",
+        "source": "race"
+      },
+      {
+        "code": "AHMX",
+        "source": "race"
+      },
+      {
+        "code": "APDX",
+        "source": "race"
+      },
+      {
+        "code": "APGX",
+        "source": "race"
+      },
+      {
+        "code": "ATPX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABA",
+        "source": "race"
+      },
+      {
+        "code": "BABN",
+        "source": "race"
+      },
+      {
+        "code": "BEEF",
+        "source": "registered"
+      },
+      {
+        "code": "BKP0",
+        "source": "race"
+      },
+      {
+        "code": "BKP1",
+        "source": "race"
+      },
+      {
+        "code": "BKP2",
+        "source": "race"
+      },
+      {
+        "code": "BKP3",
+        "source": "race"
+      },
+      {
+        "code": "BKP4",
+        "source": "race"
+      },
+      {
+        "code": "BPAC",
+        "source": "race"
+      },
+      {
+        "code": "BPBS",
+        "source": "race"
+      },
+      {
+        "code": "BPEM",
+        "source": "race"
+      },
+      {
+        "code": "BPGR",
+        "source": "race"
+      },
+      {
+        "code": "BPLI",
+        "source": "race"
+      },
+      {
+        "code": "BPQM",
+        "source": "race"
+      },
+      {
+        "code": "BPWC",
+        "source": "race"
+      }
+    ]
+  },
+  "goldraaka": {
+    "slug": "goldraaka",
+    "name": "Gol-Draaka",
+    "race": "Plaguelords",
+    "source": "F:\\games\\tpe\\Factions\\Plaguelords\\goldraaka.xml",
+    "units": [
+      {
+        "code": "AADU",
+        "source": "multi"
+      },
+      {
+        "code": "AADW",
+        "source": "multi"
+      },
+      {
+        "code": "AAHA",
+        "source": "registered"
+      },
+      {
+        "code": "AAIB",
+        "source": "registered"
+      },
+      {
+        "code": "AGAB",
+        "source": "race"
+      },
+      {
+        "code": "AGBP",
+        "source": "race"
+      },
+      {
+        "code": "AGBX",
+        "source": "race"
+      },
+      {
+        "code": "AGBY",
+        "source": "race"
+      },
+      {
+        "code": "AGCR",
+        "source": "registered"
+      },
+      {
+        "code": "AGCY",
+        "source": "race"
+      },
+      {
+        "code": "AGFL",
+        "source": "race"
+      },
+      {
+        "code": "AGGP",
+        "source": "race"
+      },
+      {
+        "code": "AGGX",
+        "source": "race"
+      },
+      {
+        "code": "AGGZ",
+        "source": "race"
+      },
+      {
+        "code": "AGHY",
+        "source": "race"
+      },
+      {
+        "code": "AGIA",
+        "source": "race"
+      },
+      {
+        "code": "AGOZ",
+        "source": "race"
+      },
+      {
+        "code": "AGPC",
+        "source": "race"
+      },
+      {
+        "code": "AGPY",
+        "source": "race"
+      },
+      {
+        "code": "AGSL",
+        "source": "race"
+      },
+      {
+        "code": "AGSP",
+        "source": "race"
+      },
+      {
+        "code": "APCE",
+        "source": "race"
+      },
+      {
+        "code": "APCP",
+        "source": "race"
+      },
+      {
+        "code": "ASBA",
+        "source": "registered"
+      },
+      {
+        "code": "ATGX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACP",
+        "source": "race"
+      },
+      {
+        "code": "BATE",
+        "source": "race"
+      },
+      {
+        "code": "BKG0",
+        "source": "race"
+      },
+      {
+        "code": "BKG1",
+        "source": "race"
+      },
+      {
+        "code": "BKG2",
+        "source": "race"
+      },
+      {
+        "code": "BKG3",
+        "source": "race"
+      },
+      {
+        "code": "BKG4",
+        "source": "race"
+      },
+      {
+        "code": "BPBC",
+        "source": "race"
+      },
+      {
+        "code": "BPBI",
+        "source": "race"
+      },
+      {
+        "code": "BPDE",
+        "source": "race"
+      },
+      {
+        "code": "BPFC",
+        "source": "race"
+      },
+      {
+        "code": "BPHC",
+        "source": "race"
+      },
+      {
+        "code": "BPIC",
+        "source": "race"
+      },
+      {
+        "code": "BPIS",
+        "source": "registered"
+      },
+      {
+        "code": "BPLB",
+        "source": "race"
+      },
+      {
+        "code": "BPPP",
+        "source": "race"
+      },
+      {
+        "code": "BPPS",
+        "source": "race"
+      },
+      {
+        "code": "BPSP",
+        "source": "race"
+      },
+      {
+        "code": "BWPE",
+        "source": "race"
+      }
+    ]
+  },
+  "graww": {
+    "slug": "graww",
+    "name": "Graww",
+    "race": "Orc",
+    "source": "F:\\games\\tpe\\Factions\\Orc\\graww.xml",
+    "units": [
+      {
+        "code": "AADW",
+        "source": "multi"
+      },
+      {
+        "code": "AAIB",
+        "source": "registered"
+      },
+      {
+        "code": "AOBX",
+        "source": "race"
+      },
+      {
+        "code": "AOCX",
+        "source": "race"
+      },
+      {
+        "code": "AOGM",
+        "source": "race"
+      },
+      {
+        "code": "AOGX",
+        "source": "race"
+      },
+      {
+        "code": "AOGY",
+        "source": "race"
+      },
+      {
+        "code": "AOIX",
+        "source": "race"
+      },
+      {
+        "code": "AOJX",
+        "source": "race"
+      },
+      {
+        "code": "AOKX",
+        "source": "race"
+      },
+      {
+        "code": "AOMX",
+        "source": "race"
+      },
+      {
+        "code": "AONX",
+        "source": "race"
+      },
+      {
+        "code": "AOOR",
+        "source": "registered"
+      },
+      {
+        "code": "AOOX",
+        "source": "race"
+      },
+      {
+        "code": "AOSX",
+        "source": "race"
+      },
+      {
+        "code": "ATOX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABP",
+        "source": "race"
+      },
+      {
+        "code": "BABY",
+        "source": "race"
+      },
+      {
+        "code": "BAGT",
+        "source": "race"
+      },
+      {
+        "code": "BASM",
+        "source": "race"
+      },
+      {
+        "code": "BKO0",
+        "source": "race"
+      },
+      {
+        "code": "BKO1",
+        "source": "race"
+      },
+      {
+        "code": "BKO2",
+        "source": "race"
+      },
+      {
+        "code": "BKO3",
+        "source": "race"
+      },
+      {
+        "code": "BKO4",
+        "source": "race"
+      },
+      {
+        "code": "BOWS",
+        "source": "race"
+      },
+      {
+        "code": "BPOH",
+        "source": "race"
+      },
+      {
+        "code": "BSVP",
+        "source": "race"
+      },
+      {
+        "code": "BWTP",
+        "source": "race"
+      }
+    ]
+  },
+  "guardian": {
+    "slug": "guardian",
+    "name": "The Guardian Order",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\guardia.xml",
+    "units": [
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "registered"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "hadesha": {
+    "slug": "hadesha",
+    "name": "Hadesha, World of Nightmares",
+    "race": "Daemon",
+    "source": "F:\\games\\tpe\\Factions\\Daemon\\hadeshaworldofnightmares.xml",
+    "units": [
+      {
+        "code": "AADE",
+        "source": "race"
+      },
+      {
+        "code": "AAIM",
+        "source": "race"
+      },
+      {
+        "code": "ADID",
+        "source": "race"
+      },
+      {
+        "code": "APCD",
+        "source": "race"
+      },
+      {
+        "code": "ARIF",
+        "source": "race"
+      },
+      {
+        "code": "ATVX",
+        "source": "race"
+      },
+      {
+        "code": "AVBX",
+        "source": "race"
+      },
+      {
+        "code": "AVCX",
+        "source": "race"
+      },
+      {
+        "code": "AVDX",
+        "source": "race"
+      },
+      {
+        "code": "AVGX",
+        "source": "race"
+      },
+      {
+        "code": "AVHH",
+        "source": "race"
+      },
+      {
+        "code": "AVIX",
+        "source": "race"
+      },
+      {
+        "code": "AVJX",
+        "source": "race"
+      },
+      {
+        "code": "AVPH",
+        "source": "race"
+      },
+      {
+        "code": "AVSC",
+        "source": "race"
+      },
+      {
+        "code": "AVSN",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPI",
+        "source": "race"
+      },
+      {
+        "code": "BAS0",
+        "source": "race"
+      },
+      {
+        "code": "BAS1",
+        "source": "race"
+      },
+      {
+        "code": "BAS2",
+        "source": "race"
+      },
+      {
+        "code": "BATD",
+        "source": "race"
+      },
+      {
+        "code": "BKS0",
+        "source": "race"
+      },
+      {
+        "code": "BKS1",
+        "source": "race"
+      },
+      {
+        "code": "BKS2",
+        "source": "race"
+      },
+      {
+        "code": "BKS3",
+        "source": "race"
+      },
+      {
+        "code": "BKS4",
+        "source": "race"
+      },
+      {
+        "code": "BKV0",
+        "source": "race"
+      },
+      {
+        "code": "BKV1",
+        "source": "race"
+      },
+      {
+        "code": "BKV2",
+        "source": "race"
+      },
+      {
+        "code": "BKV3",
+        "source": "race"
+      },
+      {
+        "code": "BKV4",
+        "source": "race"
+      },
+      {
+        "code": "BPCS",
+        "source": "race"
+      },
+      {
+        "code": "BPGA",
+        "source": "race"
+      },
+      {
+        "code": "BPPO",
+        "source": "race"
+      },
+      {
+        "code": "BWL0",
+        "source": "race"
+      },
+      {
+        "code": "BWL1",
+        "source": "race"
+      }
+    ]
+  },
+  "ironfist": {
+    "slug": "ironfist",
+    "name": "Order of the Iron Fist",
+    "race": "Minotaur",
+    "source": "F:\\games\\tpe\\Factions\\Minotaur\\order_of_the_iron_fist.xml",
+    "units": [
+      {
+        "code": "AADW",
+        "source": "multi"
+      },
+      {
+        "code": "AGNO",
+        "source": "race"
+      },
+      {
+        "code": "AMGS",
+        "source": "race"
+      },
+      {
+        "code": "AMGX",
+        "source": "race"
+      },
+      {
+        "code": "AMIX",
+        "source": "race"
+      },
+      {
+        "code": "AMJX",
+        "source": "race"
+      },
+      {
+        "code": "AMLX",
+        "source": "race"
+      },
+      {
+        "code": "AMMX",
+        "source": "race"
+      },
+      {
+        "code": "AMNX",
+        "source": "race"
+      },
+      {
+        "code": "AMSW",
+        "source": "race"
+      },
+      {
+        "code": "AOXX",
+        "source": "race"
+      },
+      {
+        "code": "APCB",
+        "source": "race"
+      },
+      {
+        "code": "ATMX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPN",
+        "source": "race"
+      },
+      {
+        "code": "BKH0",
+        "source": "race"
+      },
+      {
+        "code": "BKH1",
+        "source": "race"
+      },
+      {
+        "code": "BKH2",
+        "source": "race"
+      },
+      {
+        "code": "BKH3",
+        "source": "race"
+      },
+      {
+        "code": "BKH4",
+        "source": "race"
+      },
+      {
+        "code": "BPAR",
+        "source": "race"
+      },
+      {
+        "code": "BPDA",
+        "source": "multi"
+      },
+      {
+        "code": "BPHG",
+        "source": "race"
+      },
+      {
+        "code": "BPIN",
+        "source": "race"
+      },
+      {
+        "code": "BPIW",
+        "source": "race"
+      },
+      {
+        "code": "BPLO",
+        "source": "race"
+      },
+      {
+        "code": "BPPD",
+        "source": "race"
+      },
+      {
+        "code": "BPSH",
+        "source": "race"
+      }
+    ]
+  },
+  "ironfortress": {
+    "slug": "ironfortress",
+    "name": "The Iron Fortress",
+    "race": "Daemon",
+    "source": "F:\\games\\tpe\\Factions\\Daemon\\ironfortress.xml",
+    "units": [
+      {
+        "code": "AADE",
+        "source": "race"
+      },
+      {
+        "code": "AADN",
+        "source": "multi"
+      },
+      {
+        "code": "AAIM",
+        "source": "race"
+      },
+      {
+        "code": "AANX",
+        "source": "registered"
+      },
+      {
+        "code": "ADID",
+        "source": "race"
+      },
+      {
+        "code": "APCD",
+        "source": "race"
+      },
+      {
+        "code": "ARIF",
+        "source": "race"
+      },
+      {
+        "code": "ATVX",
+        "source": "race"
+      },
+      {
+        "code": "AVBX",
+        "source": "multi"
+      },
+      {
+        "code": "AVCX",
+        "source": "race"
+      },
+      {
+        "code": "AVDX",
+        "source": "race"
+      },
+      {
+        "code": "AVGX",
+        "source": "race"
+      },
+      {
+        "code": "AVHH",
+        "source": "race"
+      },
+      {
+        "code": "AVIX",
+        "source": "race"
+      },
+      {
+        "code": "AVJX",
+        "source": "race"
+      },
+      {
+        "code": "AVPH",
+        "source": "race"
+      },
+      {
+        "code": "AVSC",
+        "source": "race"
+      },
+      {
+        "code": "AVSN",
+        "source": "race"
+      },
+      {
+        "code": "AXXX",
+        "source": "registered"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPI",
+        "source": "race"
+      },
+      {
+        "code": "BAS0",
+        "source": "race"
+      },
+      {
+        "code": "BAS1",
+        "source": "race"
+      },
+      {
+        "code": "BAS2",
+        "source": "race"
+      },
+      {
+        "code": "BATD",
+        "source": "race"
+      },
+      {
+        "code": "BKS0",
+        "source": "registered"
+      },
+      {
+        "code": "BKS1",
+        "source": "multi"
+      },
+      {
+        "code": "BKS2",
+        "source": "multi"
+      },
+      {
+        "code": "BKS3",
+        "source": "multi"
+      },
+      {
+        "code": "BKS4",
+        "source": "multi"
+      },
+      {
+        "code": "BKV0",
+        "source": "race"
+      },
+      {
+        "code": "BKV1",
+        "source": "race"
+      },
+      {
+        "code": "BKV2",
+        "source": "race"
+      },
+      {
+        "code": "BKV3",
+        "source": "race"
+      },
+      {
+        "code": "BKV4",
+        "source": "race"
+      },
+      {
+        "code": "BPCS",
+        "source": "race"
+      },
+      {
+        "code": "BPGA",
+        "source": "race"
+      },
+      {
+        "code": "BPPO",
+        "source": "race"
+      },
+      {
+        "code": "BWL0",
+        "source": "race"
+      },
+      {
+        "code": "BWL1",
+        "source": "race"
+      },
+      {
+        "code": "BWMO",
+        "source": "registered"
+      }
+    ]
+  },
+  "kaghri": {
+    "slug": "kaghri",
+    "name": "The Kagh'ri Sect",
+    "race": "Swarm",
+    "source": "F:\\games\\tpe\\Factions\\Swarm\\thekaghrisect.xml",
+    "units": [
+      {
+        "code": "AADG",
+        "source": "multi"
+      },
+      {
+        "code": "AMWA",
+        "source": "race"
+      },
+      {
+        "code": "APCA",
+        "source": "race"
+      },
+      {
+        "code": "APCK",
+        "source": "race"
+      },
+      {
+        "code": "ARBX",
+        "source": "race"
+      },
+      {
+        "code": "ARCX",
+        "source": "race"
+      },
+      {
+        "code": "ARDD",
+        "source": "race"
+      },
+      {
+        "code": "ARDE",
+        "source": "race"
+      },
+      {
+        "code": "ARG2",
+        "source": "registered"
+      },
+      {
+        "code": "ARG3",
+        "source": "race"
+      },
+      {
+        "code": "ARGX",
+        "source": "race"
+      },
+      {
+        "code": "ARIX",
+        "source": "race"
+      },
+      {
+        "code": "ARJX",
+        "source": "race"
+      },
+      {
+        "code": "ARMM",
+        "source": "race"
+      },
+      {
+        "code": "ARMX",
+        "source": "race"
+      },
+      {
+        "code": "ARQA",
+        "source": "race"
+      },
+      {
+        "code": "ARXX",
+        "source": "race"
+      },
+      {
+        "code": "ATRX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABC",
+        "source": "race"
+      },
+      {
+        "code": "BAH0",
+        "source": "race"
+      },
+      {
+        "code": "BAH1",
+        "source": "race"
+      },
+      {
+        "code": "BAH2",
+        "source": "race"
+      },
+      {
+        "code": "BAH3",
+        "source": "race"
+      },
+      {
+        "code": "BAH4",
+        "source": "race"
+      },
+      {
+        "code": "BKR0",
+        "source": "race"
+      },
+      {
+        "code": "BKR1",
+        "source": "race"
+      },
+      {
+        "code": "BKR2",
+        "source": "race"
+      },
+      {
+        "code": "BKR3",
+        "source": "race"
+      },
+      {
+        "code": "BKR4",
+        "source": "race"
+      },
+      {
+        "code": "BPEC",
+        "source": "race"
+      },
+      {
+        "code": "BPSK",
+        "source": "race"
+      },
+      {
+        "code": "BPSQ",
+        "source": "race"
+      },
+      {
+        "code": "BPWA",
+        "source": "race"
+      },
+      {
+        "code": "BSDV",
+        "source": "registered"
+      }
+    ]
+  },
+  "kalpaxotl": {
+    "slug": "kalpaxotl",
+    "name": "Sun Ssrathi of Kalpaxotl",
+    "race": "Ssrathi",
+    "source": "F:\\games\\tpe\\Factions\\Ssrathi\\sunssrathiofkalpaxotl.xml",
+    "units": [
+      {
+        "code": "ALBX",
+        "source": "race"
+      },
+      {
+        "code": "ALCX",
+        "source": "race"
+      },
+      {
+        "code": "ALDX",
+        "source": "race"
+      },
+      {
+        "code": "ALEX",
+        "source": "race"
+      },
+      {
+        "code": "ALGX",
+        "source": "race"
+      },
+      {
+        "code": "ALIX",
+        "source": "race"
+      },
+      {
+        "code": "ALMX",
+        "source": "race"
+      },
+      {
+        "code": "ATLX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAKS",
+        "source": "race"
+      },
+      {
+        "code": "BARS",
+        "source": "race"
+      },
+      {
+        "code": "BAWS",
+        "source": "race"
+      },
+      {
+        "code": "BKL0",
+        "source": "race"
+      },
+      {
+        "code": "BKL1",
+        "source": "race"
+      },
+      {
+        "code": "BKL2",
+        "source": "race"
+      },
+      {
+        "code": "BKL3",
+        "source": "race"
+      },
+      {
+        "code": "BKL4",
+        "source": "race"
+      },
+      {
+        "code": "BPCP",
+        "source": "race"
+      },
+      {
+        "code": "BPHA",
+        "source": "race"
+      },
+      {
+        "code": "BPLP",
+        "source": "race"
+      },
+      {
+        "code": "BPSA",
+        "source": "race"
+      },
+      {
+        "code": "BPYP",
+        "source": "race"
+      },
+      {
+        "code": "BWCT",
+        "source": "race"
+      },
+      {
+        "code": "BWST",
+        "source": "race"
+      }
+    ]
+  },
+  "khamar": {
+    "slug": "khamar",
+    "name": "Khamar, City of Artifice",
+    "race": "Dwarf",
+    "source": "F:\\games\\tpe\\Factions\\Dwarf\\khamar_city_of_artifice.xml",
+    "units": [
+      {
+        "code": "AAMX",
+        "source": "registered"
+      },
+      {
+        "code": "AASX",
+        "source": "registered"
+      },
+      {
+        "code": "ADBX",
+        "source": "race"
+      },
+      {
+        "code": "ADGX",
+        "source": "multi"
+      },
+      {
+        "code": "ADI2",
+        "source": "race"
+      },
+      {
+        "code": "ADIA",
+        "source": "race"
+      },
+      {
+        "code": "ADIX",
+        "source": "race"
+      },
+      {
+        "code": "ADJX",
+        "source": "race"
+      },
+      {
+        "code": "ADLX",
+        "source": "race"
+      },
+      {
+        "code": "ADMA",
+        "source": "registered"
+      },
+      {
+        "code": "ADOX",
+        "source": "race"
+      },
+      {
+        "code": "ADSX",
+        "source": "race"
+      },
+      {
+        "code": "ADTS",
+        "source": "race"
+      },
+      {
+        "code": "ATDX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAAR",
+        "source": "race"
+      },
+      {
+        "code": "BKD0",
+        "source": "race"
+      },
+      {
+        "code": "BKD1",
+        "source": "race"
+      },
+      {
+        "code": "BKD2",
+        "source": "race"
+      },
+      {
+        "code": "BKD3",
+        "source": "race"
+      },
+      {
+        "code": "BKD4",
+        "source": "race"
+      },
+      {
+        "code": "BPBR",
+        "source": "race"
+      },
+      {
+        "code": "BPCL",
+        "source": "race"
+      },
+      {
+        "code": "BPFO",
+        "source": "race"
+      },
+      {
+        "code": "BPTP",
+        "source": "race"
+      },
+      {
+        "code": "BPWS",
+        "source": "race"
+      }
+    ]
+  },
+  "khazagar": {
+    "slug": "khazagar",
+    "name": "Khaz Agar",
+    "race": "Dwarf",
+    "source": "F:\\games\\tpe\\Factions\\Dwarf\\khaz_agar.xml",
+    "units": [
+      {
+        "code": "ADBX",
+        "source": "race"
+      },
+      {
+        "code": "ADGX",
+        "source": "race"
+      },
+      {
+        "code": "ADI2",
+        "source": "race"
+      },
+      {
+        "code": "ADIA",
+        "source": "race"
+      },
+      {
+        "code": "ADIX",
+        "source": "race"
+      },
+      {
+        "code": "ADJX",
+        "source": "race"
+      },
+      {
+        "code": "ADLX",
+        "source": "race"
+      },
+      {
+        "code": "ADMA",
+        "source": "race"
+      },
+      {
+        "code": "ADOX",
+        "source": "race"
+      },
+      {
+        "code": "ADSX",
+        "source": "race"
+      },
+      {
+        "code": "ADTS",
+        "source": "race"
+      },
+      {
+        "code": "ATDX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAAR",
+        "source": "race"
+      },
+      {
+        "code": "BKD0",
+        "source": "race"
+      },
+      {
+        "code": "BKD1",
+        "source": "race"
+      },
+      {
+        "code": "BKD2",
+        "source": "race"
+      },
+      {
+        "code": "BKD3",
+        "source": "race"
+      },
+      {
+        "code": "BKD4",
+        "source": "race"
+      },
+      {
+        "code": "BPBR",
+        "source": "race"
+      },
+      {
+        "code": "BPCL",
+        "source": "race"
+      },
+      {
+        "code": "BPFO",
+        "source": "race"
+      },
+      {
+        "code": "BPTP",
+        "source": "race"
+      },
+      {
+        "code": "BPWS",
+        "source": "race"
+      }
+    ]
+  },
+  "khaztor": {
+    "slug": "khaztor",
+    "name": "Khaz-Tor, the Cursed Empire",
+    "race": "Dark Dwarf",
+    "source": "F:\\games\\tpe\\Factions\\DarkDwarf\\khaztorthecursedempire.xml",
+    "units": [],
+    "buildings": []
+  },
+  "kor": {
+    "slug": "kor",
+    "name": "Orcs of Kor",
+    "race": "Orc",
+    "source": "F:\\games\\tpe\\Factions\\Orc\\orcsofkor.xml",
+    "units": [
+      {
+        "code": "AOBX",
+        "source": "race"
+      },
+      {
+        "code": "AOCX",
+        "source": "race"
+      },
+      {
+        "code": "AOGM",
+        "source": "race"
+      },
+      {
+        "code": "AOGX",
+        "source": "race"
+      },
+      {
+        "code": "AOGY",
+        "source": "race"
+      },
+      {
+        "code": "AOIX",
+        "source": "race"
+      },
+      {
+        "code": "AOJX",
+        "source": "race"
+      },
+      {
+        "code": "AOKX",
+        "source": "race"
+      },
+      {
+        "code": "AOMX",
+        "source": "race"
+      },
+      {
+        "code": "AONX",
+        "source": "race"
+      },
+      {
+        "code": "AOOR",
+        "source": "race"
+      },
+      {
+        "code": "AOOX",
+        "source": "race"
+      },
+      {
+        "code": "AOSX",
+        "source": "race"
+      },
+      {
+        "code": "ATOX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABP",
+        "source": "race"
+      },
+      {
+        "code": "BABY",
+        "source": "race"
+      },
+      {
+        "code": "BAGT",
+        "source": "race"
+      },
+      {
+        "code": "BASM",
+        "source": "race"
+      },
+      {
+        "code": "BKO0",
+        "source": "race"
+      },
+      {
+        "code": "BKO1",
+        "source": "race"
+      },
+      {
+        "code": "BKO2",
+        "source": "race"
+      },
+      {
+        "code": "BKO3",
+        "source": "race"
+      },
+      {
+        "code": "BKO4",
+        "source": "race"
+      },
+      {
+        "code": "BOWS",
+        "source": "race"
+      },
+      {
+        "code": "BPOH",
+        "source": "race"
+      },
+      {
+        "code": "BSVP",
+        "source": "race"
+      },
+      {
+        "code": "BWTP",
+        "source": "race"
+      }
+    ]
+  },
+  "koulis": {
+    "slug": "koulis",
+    "name": "Revenants of K'Oulis",
+    "race": "Plaguelords",
+    "source": "F:\\games\\tpe\\Factions\\Plaguelords\\revenantsofkhoulis.xml",
+    "units": [
+      {
+        "code": "AGAB",
+        "source": "race"
+      },
+      {
+        "code": "AGBP",
+        "source": "race"
+      },
+      {
+        "code": "AGBX",
+        "source": "race"
+      },
+      {
+        "code": "AGBY",
+        "source": "race"
+      },
+      {
+        "code": "AGCR",
+        "source": "race"
+      },
+      {
+        "code": "AGCY",
+        "source": "race"
+      },
+      {
+        "code": "AGFL",
+        "source": "race"
+      },
+      {
+        "code": "AGGP",
+        "source": "race"
+      },
+      {
+        "code": "AGGX",
+        "source": "race"
+      },
+      {
+        "code": "AGGZ",
+        "source": "race"
+      },
+      {
+        "code": "AGHY",
+        "source": "race"
+      },
+      {
+        "code": "AGIA",
+        "source": "race"
+      },
+      {
+        "code": "AGOZ",
+        "source": "race"
+      },
+      {
+        "code": "AGPC",
+        "source": "race"
+      },
+      {
+        "code": "AGPY",
+        "source": "race"
+      },
+      {
+        "code": "AGSL",
+        "source": "race"
+      },
+      {
+        "code": "AGSP",
+        "source": "race"
+      },
+      {
+        "code": "APCE",
+        "source": "race"
+      },
+      {
+        "code": "APCP",
+        "source": "race"
+      },
+      {
+        "code": "ATGX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACP",
+        "source": "race"
+      },
+      {
+        "code": "BATE",
+        "source": "race"
+      },
+      {
+        "code": "BKG0",
+        "source": "race"
+      },
+      {
+        "code": "BKG1",
+        "source": "race"
+      },
+      {
+        "code": "BKG2",
+        "source": "race"
+      },
+      {
+        "code": "BKG3",
+        "source": "race"
+      },
+      {
+        "code": "BKG4",
+        "source": "race"
+      },
+      {
+        "code": "BPBC",
+        "source": "race"
+      },
+      {
+        "code": "BPBI",
+        "source": "race"
+      },
+      {
+        "code": "BPDE",
+        "source": "race"
+      },
+      {
+        "code": "BPFC",
+        "source": "race"
+      },
+      {
+        "code": "BPHC",
+        "source": "race"
+      },
+      {
+        "code": "BPIC",
+        "source": "race"
+      },
+      {
+        "code": "BPIS",
+        "source": "race"
+      },
+      {
+        "code": "BPLB",
+        "source": "race"
+      },
+      {
+        "code": "BPPP",
+        "source": "race"
+      },
+      {
+        "code": "BPPS",
+        "source": "race"
+      },
+      {
+        "code": "BPSP",
+        "source": "race"
+      },
+      {
+        "code": "BTRL",
+        "source": "registered"
+      },
+      {
+        "code": "BWPE",
+        "source": "race"
+      }
+    ]
+  },
+  "kvarr": {
+    "slug": "kvarr",
+    "name": "Beastmen of K'Varr",
+    "race": "Minotaur",
+    "source": "F:\\games\\tpe\\Factions\\Minotaur\\beastmenofkvarr.xml",
+    "units": [
+      {
+        "code": "AGNO",
+        "source": "race"
+      },
+      {
+        "code": "AMGS",
+        "source": "race"
+      },
+      {
+        "code": "AMGX",
+        "source": "race"
+      },
+      {
+        "code": "AMIX",
+        "source": "race"
+      },
+      {
+        "code": "AMJX",
+        "source": "race"
+      },
+      {
+        "code": "AMLX",
+        "source": "race"
+      },
+      {
+        "code": "AMMX",
+        "source": "race"
+      },
+      {
+        "code": "AMNX",
+        "source": "race"
+      },
+      {
+        "code": "AMSW",
+        "source": "race"
+      },
+      {
+        "code": "AOXX",
+        "source": "race"
+      },
+      {
+        "code": "APCB",
+        "source": "race"
+      },
+      {
+        "code": "ATMX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPN",
+        "source": "race"
+      },
+      {
+        "code": "BKH0",
+        "source": "race"
+      },
+      {
+        "code": "BKH1",
+        "source": "race"
+      },
+      {
+        "code": "BKH2",
+        "source": "race"
+      },
+      {
+        "code": "BKH3",
+        "source": "race"
+      },
+      {
+        "code": "BKH4",
+        "source": "race"
+      },
+      {
+        "code": "BPAR",
+        "source": "race"
+      },
+      {
+        "code": "BPDA",
+        "source": "race"
+      },
+      {
+        "code": "BPHG",
+        "source": "race"
+      },
+      {
+        "code": "BPIN",
+        "source": "race"
+      },
+      {
+        "code": "BPIW",
+        "source": "race"
+      },
+      {
+        "code": "BPLO",
+        "source": "race"
+      },
+      {
+        "code": "BPPD",
+        "source": "race"
+      },
+      {
+        "code": "BPSH",
+        "source": "race"
+      }
+    ]
+  },
+  "lindenloth": {
+    "slug": "lindenloth",
+    "name": "Lindenloth",
+    "race": "Barbarian",
+    "source": "F:\\games\\tpe\\Factions\\Barbarian\\lindenloth.xml",
+    "units": [
+      {
+        "code": "AADN",
+        "source": "multi"
+      },
+      {
+        "code": "AAWY",
+        "source": "registered"
+      },
+      {
+        "code": "ABBX",
+        "source": "race"
+      },
+      {
+        "code": "ABCX",
+        "source": "race"
+      },
+      {
+        "code": "ABDX",
+        "source": "race"
+      },
+      {
+        "code": "ABEX",
+        "source": "race"
+      },
+      {
+        "code": "ABGG",
+        "source": "race"
+      },
+      {
+        "code": "ABGX",
+        "source": "race"
+      },
+      {
+        "code": "ABIX",
+        "source": "multi"
+      },
+      {
+        "code": "ABMX",
+        "source": "race"
+      },
+      {
+        "code": "ABSG",
+        "source": "race"
+      },
+      {
+        "code": "AFBX",
+        "source": "registered"
+      },
+      {
+        "code": "ASBA",
+        "source": "multi"
+      },
+      {
+        "code": "ATBX",
+        "source": "race"
+      },
+      {
+        "code": "AWFX",
+        "source": "race"
+      },
+      {
+        "code": "AWJX",
+        "source": "registered"
+      },
+      {
+        "code": "AWKX",
+        "source": "registered"
+      },
+      {
+        "code": "AWNX",
+        "source": "registered"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACA",
+        "source": "race"
+      },
+      {
+        "code": "BACL",
+        "source": "registered"
+      },
+      {
+        "code": "BBK0",
+        "source": "race"
+      },
+      {
+        "code": "BBK1",
+        "source": "race"
+      },
+      {
+        "code": "BKB0",
+        "source": "race"
+      },
+      {
+        "code": "BKB1",
+        "source": "race"
+      },
+      {
+        "code": "BKB2",
+        "source": "race"
+      },
+      {
+        "code": "BKB3",
+        "source": "race"
+      },
+      {
+        "code": "BKB4",
+        "source": "race"
+      },
+      {
+        "code": "BPAT",
+        "source": "race"
+      },
+      {
+        "code": "BPCO",
+        "source": "race"
+      },
+      {
+        "code": "BPHU",
+        "source": "race"
+      },
+      {
+        "code": "BPMI",
+        "source": "race"
+      },
+      {
+        "code": "BPST",
+        "source": "race"
+      },
+      {
+        "code": "BPSW",
+        "source": "race"
+      },
+      {
+        "code": "BWBR",
+        "source": "registered"
+      }
+    ]
+  },
+  "lunarion": {
+    "slug": "lunarion",
+    "name": "Isle of Lunarion",
+    "race": "High Elf",
+    "source": "F:\\games\\tpe\\Factions\\HighElf\\isleoflunarion.xml",
+    "units": [],
+    "buildings": []
+  },
+  "malignus": {
+    "slug": "malignus",
+    "name": "Order of Malignus",
+    "race": "Minotaur",
+    "source": "F:\\games\\tpe\\Factions\\Minotaur\\order_of_malignus.xml",
+    "units": [
+      {
+        "code": "AADW",
+        "source": "multi"
+      },
+      {
+        "code": "AAHA",
+        "source": "registered"
+      },
+      {
+        "code": "AGNO",
+        "source": "race"
+      },
+      {
+        "code": "AMGS",
+        "source": "race"
+      },
+      {
+        "code": "AMGX",
+        "source": "race"
+      },
+      {
+        "code": "AMIX",
+        "source": "race"
+      },
+      {
+        "code": "AMJX",
+        "source": "race"
+      },
+      {
+        "code": "AMLX",
+        "source": "race"
+      },
+      {
+        "code": "AMMX",
+        "source": "race"
+      },
+      {
+        "code": "AMNX",
+        "source": "race"
+      },
+      {
+        "code": "AMSW",
+        "source": "race"
+      },
+      {
+        "code": "AOXX",
+        "source": "race"
+      },
+      {
+        "code": "APCB",
+        "source": "race"
+      },
+      {
+        "code": "ATMX",
+        "source": "multi"
+      },
+      {
+        "code": "AVCX",
+        "source": "registered"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPN",
+        "source": "race"
+      },
+      {
+        "code": "BKH0",
+        "source": "race"
+      },
+      {
+        "code": "BKH1",
+        "source": "race"
+      },
+      {
+        "code": "BKH2",
+        "source": "race"
+      },
+      {
+        "code": "BKH3",
+        "source": "race"
+      },
+      {
+        "code": "BKH4",
+        "source": "race"
+      },
+      {
+        "code": "BPAR",
+        "source": "race"
+      },
+      {
+        "code": "BPDA",
+        "source": "race"
+      },
+      {
+        "code": "BPHG",
+        "source": "race"
+      },
+      {
+        "code": "BPIN",
+        "source": "race"
+      },
+      {
+        "code": "BPIW",
+        "source": "race"
+      },
+      {
+        "code": "BPLO",
+        "source": "race"
+      },
+      {
+        "code": "BPPD",
+        "source": "race"
+      },
+      {
+        "code": "BPSH",
+        "source": "registered"
+      }
+    ]
+  },
+  "mirea": {
+    "slug": "mirea",
+    "name": "Crusaders of Mirea",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\crusaders_of_mirea.xml",
+    "units": [
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "race"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "mortuus": {
+    "slug": "mortuus",
+    "name": "The Legion of Mortuus",
+    "race": "Undead",
+    "source": "F:\\games\\tpe\\Factions\\Undead\\the_legion_of_mortuus.xml",
+    "units": [
+      {
+        "code": "ASPR",
+        "source": "race"
+      },
+      {
+        "code": "ATUX",
+        "source": "race"
+      },
+      {
+        "code": "AUAX",
+        "source": "race"
+      },
+      {
+        "code": "AUBX",
+        "source": "race"
+      },
+      {
+        "code": "AUCX",
+        "source": "race"
+      },
+      {
+        "code": "AUGX",
+        "source": "race"
+      },
+      {
+        "code": "AUIX",
+        "source": "race"
+      },
+      {
+        "code": "AUJX",
+        "source": "race"
+      },
+      {
+        "code": "AUKG",
+        "source": "race"
+      },
+      {
+        "code": "AUKX",
+        "source": "race"
+      },
+      {
+        "code": "AULX",
+        "source": "race"
+      },
+      {
+        "code": "AUMX",
+        "source": "race"
+      },
+      {
+        "code": "AUNX",
+        "source": "race"
+      },
+      {
+        "code": "AUXX",
+        "source": "race"
+      },
+      {
+        "code": "AXXX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACE",
+        "source": "race"
+      },
+      {
+        "code": "BAGR",
+        "source": "race"
+      },
+      {
+        "code": "BAGY",
+        "source": "race"
+      },
+      {
+        "code": "BKC0",
+        "source": "race"
+      },
+      {
+        "code": "BKC1",
+        "source": "race"
+      },
+      {
+        "code": "BKC2",
+        "source": "race"
+      },
+      {
+        "code": "BKC3",
+        "source": "race"
+      },
+      {
+        "code": "BKC4",
+        "source": "race"
+      },
+      {
+        "code": "BKN0",
+        "source": "race"
+      },
+      {
+        "code": "BKN1",
+        "source": "race"
+      },
+      {
+        "code": "BKN2",
+        "source": "race"
+      },
+      {
+        "code": "BKN3",
+        "source": "race"
+      },
+      {
+        "code": "BKN4",
+        "source": "race"
+      },
+      {
+        "code": "BKU0",
+        "source": "race"
+      },
+      {
+        "code": "BKU1",
+        "source": "race"
+      },
+      {
+        "code": "BKU2",
+        "source": "race"
+      },
+      {
+        "code": "BKU3",
+        "source": "race"
+      },
+      {
+        "code": "BKU4",
+        "source": "race"
+      },
+      {
+        "code": "BNCR",
+        "source": "race"
+      },
+      {
+        "code": "BPAS",
+        "source": "race"
+      },
+      {
+        "code": "BPBA",
+        "source": "race"
+      },
+      {
+        "code": "BPBL",
+        "source": "race"
+      },
+      {
+        "code": "BPCC",
+        "source": "race"
+      },
+      {
+        "code": "BPCG",
+        "source": "race"
+      },
+      {
+        "code": "BPDM",
+        "source": "race"
+      },
+      {
+        "code": "BPGS",
+        "source": "race"
+      },
+      {
+        "code": "BPHT",
+        "source": "race"
+      },
+      {
+        "code": "BPLD",
+        "source": "race"
+      },
+      {
+        "code": "BPLL",
+        "source": "race"
+      },
+      {
+        "code": "BPML",
+        "source": "race"
+      },
+      {
+        "code": "BWTI",
+        "source": "race"
+      }
+    ]
+  },
+  "newlysean": {
+    "slug": "newlysean",
+    "name": "New Lysean Empire",
+    "race": "Empire",
+    "source": "F:\\games\\tpe\\Factions\\Empire\\newlyseanempire.xml",
+    "units": [
+      {
+        "code": "AADB",
+        "source": "multi"
+      },
+      {
+        "code": "ABSG",
+        "source": "registered"
+      },
+      {
+        "code": "AHCX",
+        "source": "multi"
+      },
+      {
+        "code": "AHGB",
+        "source": "race"
+      },
+      {
+        "code": "AHGI",
+        "source": "race"
+      },
+      {
+        "code": "AHGR",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "multi"
+      },
+      {
+        "code": "AHHS",
+        "source": "race"
+      },
+      {
+        "code": "AHIX",
+        "source": "race"
+      },
+      {
+        "code": "AHJX",
+        "source": "race"
+      },
+      {
+        "code": "AHMX",
+        "source": "race"
+      },
+      {
+        "code": "APDX",
+        "source": "race"
+      },
+      {
+        "code": "APGX",
+        "source": "race"
+      },
+      {
+        "code": "ATPX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABA",
+        "source": "race"
+      },
+      {
+        "code": "BABN",
+        "source": "race"
+      },
+      {
+        "code": "BEEF",
+        "source": "race"
+      },
+      {
+        "code": "BKP0",
+        "source": "race"
+      },
+      {
+        "code": "BKP1",
+        "source": "race"
+      },
+      {
+        "code": "BKP2",
+        "source": "race"
+      },
+      {
+        "code": "BKP3",
+        "source": "race"
+      },
+      {
+        "code": "BKP4",
+        "source": "race"
+      },
+      {
+        "code": "BPAC",
+        "source": "race"
+      },
+      {
+        "code": "BPBS",
+        "source": "race"
+      },
+      {
+        "code": "BPEM",
+        "source": "race"
+      },
+      {
+        "code": "BPGR",
+        "source": "race"
+      },
+      {
+        "code": "BPLI",
+        "source": "race"
+      },
+      {
+        "code": "BPQM",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "registered"
+      },
+      {
+        "code": "BPWC",
+        "source": "race"
+      }
+    ]
+  },
+  "oldones": {
+    "slug": "oldones",
+    "name": "The Old Ones",
+    "race": "Fey",
+    "source": "F:\\games\\tpe\\Factions\\Fey\\theoldones.xml",
+    "units": [
+      {
+        "code": "AASP",
+        "source": "race"
+      },
+      {
+        "code": "AEXX",
+        "source": "race"
+      },
+      {
+        "code": "AFBX",
+        "source": "race"
+      },
+      {
+        "code": "AFCN",
+        "source": "race"
+      },
+      {
+        "code": "AFGN",
+        "source": "race"
+      },
+      {
+        "code": "AFGX",
+        "source": "race"
+      },
+      {
+        "code": "AFIX",
+        "source": "race"
+      },
+      {
+        "code": "AFJX",
+        "source": "race"
+      },
+      {
+        "code": "AFMX",
+        "source": "race"
+      },
+      {
+        "code": "AFNX",
+        "source": "race"
+      },
+      {
+        "code": "AHLY",
+        "source": "race"
+      },
+      {
+        "code": "APCG",
+        "source": "race"
+      },
+      {
+        "code": "ATFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAUG",
+        "source": "race"
+      },
+      {
+        "code": "BKF0",
+        "source": "race"
+      },
+      {
+        "code": "BKF1",
+        "source": "race"
+      },
+      {
+        "code": "BKF2",
+        "source": "race"
+      },
+      {
+        "code": "BKF3",
+        "source": "race"
+      },
+      {
+        "code": "BKF4",
+        "source": "race"
+      },
+      {
+        "code": "BPFR",
+        "source": "race"
+      },
+      {
+        "code": "BPMP",
+        "source": "race"
+      },
+      {
+        "code": "BPOW",
+        "source": "race"
+      },
+      {
+        "code": "BPRB",
+        "source": "race"
+      },
+      {
+        "code": "BPTM",
+        "source": "race"
+      },
+      {
+        "code": "BPWD",
+        "source": "race"
+      }
+    ]
+  },
+  "palesea": {
+    "slug": "palesea",
+    "name": "Raiders of the Pale Sea",
+    "race": "Minotaur",
+    "source": "F:\\games\\tpe\\Factions\\Minotaur\\raiders_of_the_pale_sea.xml",
+    "units": [
+      {
+        "code": "AABA",
+        "source": "registered"
+      },
+      {
+        "code": "AADR",
+        "source": "multi"
+      },
+      {
+        "code": "AAMX",
+        "source": "registered"
+      },
+      {
+        "code": "AGNO",
+        "source": "registered"
+      },
+      {
+        "code": "AMGS",
+        "source": "race"
+      },
+      {
+        "code": "AMGX",
+        "source": "race"
+      },
+      {
+        "code": "AMIX",
+        "source": "race"
+      },
+      {
+        "code": "AMJX",
+        "source": "race"
+      },
+      {
+        "code": "AMLX",
+        "source": "race"
+      },
+      {
+        "code": "AMMX",
+        "source": "race"
+      },
+      {
+        "code": "AMNX",
+        "source": "race"
+      },
+      {
+        "code": "AMSW",
+        "source": "race"
+      },
+      {
+        "code": "AOXX",
+        "source": "race"
+      },
+      {
+        "code": "APCB",
+        "source": "race"
+      },
+      {
+        "code": "ATMX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAPN",
+        "source": "race"
+      },
+      {
+        "code": "BKH0",
+        "source": "race"
+      },
+      {
+        "code": "BKH1",
+        "source": "race"
+      },
+      {
+        "code": "BKH2",
+        "source": "race"
+      },
+      {
+        "code": "BKH3",
+        "source": "race"
+      },
+      {
+        "code": "BKH4",
+        "source": "race"
+      },
+      {
+        "code": "BPAR",
+        "source": "race"
+      },
+      {
+        "code": "BPDA",
+        "source": "race"
+      },
+      {
+        "code": "BPHG",
+        "source": "race"
+      },
+      {
+        "code": "BPIN",
+        "source": "race"
+      },
+      {
+        "code": "BPIW",
+        "source": "race"
+      },
+      {
+        "code": "BPLO",
+        "source": "race"
+      },
+      {
+        "code": "BPPD",
+        "source": "registered"
+      },
+      {
+        "code": "BPSH",
+        "source": "race"
+      }
+    ]
+  },
+  "palmyr": {
+    "slug": "palmyr",
+    "name": "Palmyr",
+    "race": "Barbarian",
+    "source": "F:\\games\\tpe\\Factions\\Barbarian\\palmyr.xml",
+    "units": [
+      {
+        "code": "ABBX",
+        "source": "race"
+      },
+      {
+        "code": "ABCX",
+        "source": "race"
+      },
+      {
+        "code": "ABDX",
+        "source": "race"
+      },
+      {
+        "code": "ABEX",
+        "source": "race"
+      },
+      {
+        "code": "ABGG",
+        "source": "race"
+      },
+      {
+        "code": "ABGX",
+        "source": "race"
+      },
+      {
+        "code": "ABIX",
+        "source": "race"
+      },
+      {
+        "code": "ABMX",
+        "source": "race"
+      },
+      {
+        "code": "ABSG",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "registered"
+      },
+      {
+        "code": "AHI2",
+        "source": "registered"
+      },
+      {
+        "code": "ATBX",
+        "source": "race"
+      },
+      {
+        "code": "AWFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACA",
+        "source": "race"
+      },
+      {
+        "code": "BACL",
+        "source": "race"
+      },
+      {
+        "code": "BBK0",
+        "source": "race"
+      },
+      {
+        "code": "BBK1",
+        "source": "race"
+      },
+      {
+        "code": "BKB0",
+        "source": "race"
+      },
+      {
+        "code": "BKB1",
+        "source": "race"
+      },
+      {
+        "code": "BKB2",
+        "source": "race"
+      },
+      {
+        "code": "BKB3",
+        "source": "race"
+      },
+      {
+        "code": "BKB4",
+        "source": "race"
+      },
+      {
+        "code": "BPAT",
+        "source": "race"
+      },
+      {
+        "code": "BPCO",
+        "source": "race"
+      },
+      {
+        "code": "BPHU",
+        "source": "race"
+      },
+      {
+        "code": "BPMI",
+        "source": "race"
+      },
+      {
+        "code": "BPST",
+        "source": "race"
+      },
+      {
+        "code": "BPSW",
+        "source": "multi"
+      }
+    ]
+  },
+  "selentine": {
+    "slug": "selentine",
+    "name": "Selentine Empire",
+    "race": "Empire",
+    "source": "F:\\games\\tpe\\Factions\\Empire\\selentineempire.xml",
+    "units": [
+      {
+        "code": "AHCX",
+        "source": "race"
+      },
+      {
+        "code": "AHGB",
+        "source": "race"
+      },
+      {
+        "code": "AHGI",
+        "source": "race"
+      },
+      {
+        "code": "AHGR",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "race"
+      },
+      {
+        "code": "AHHS",
+        "source": "race"
+      },
+      {
+        "code": "AHIX",
+        "source": "race"
+      },
+      {
+        "code": "AHJX",
+        "source": "race"
+      },
+      {
+        "code": "AHMX",
+        "source": "race"
+      },
+      {
+        "code": "APDX",
+        "source": "race"
+      },
+      {
+        "code": "APGX",
+        "source": "race"
+      },
+      {
+        "code": "ATPX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABA",
+        "source": "race"
+      },
+      {
+        "code": "BABN",
+        "source": "race"
+      },
+      {
+        "code": "BEEF",
+        "source": "race"
+      },
+      {
+        "code": "BKP0",
+        "source": "race"
+      },
+      {
+        "code": "BKP1",
+        "source": "race"
+      },
+      {
+        "code": "BKP2",
+        "source": "race"
+      },
+      {
+        "code": "BKP3",
+        "source": "race"
+      },
+      {
+        "code": "BKP4",
+        "source": "race"
+      },
+      {
+        "code": "BPAC",
+        "source": "race"
+      },
+      {
+        "code": "BPBS",
+        "source": "race"
+      },
+      {
+        "code": "BPEM",
+        "source": "race"
+      },
+      {
+        "code": "BPGR",
+        "source": "race"
+      },
+      {
+        "code": "BPLI",
+        "source": "race"
+      },
+      {
+        "code": "BPQM",
+        "source": "race"
+      },
+      {
+        "code": "BPWC",
+        "source": "race"
+      }
+    ]
+  },
+  "silvermyr": {
+    "slug": "silvermyr",
+    "name": "Forest of Silvermyr",
+    "race": "Wood Elf",
+    "source": "F:\\games\\tpe\\Factions\\WoodElf\\forestofsilvermyr.xml",
+    "units": [],
+    "buildings": []
+  },
+  "solhaven": {
+    "slug": "solhaven",
+    "name": "Sylvan Elves of Solhaven",
+    "race": "Wood Elf",
+    "source": "F:\\games\\tpe\\Factions\\WoodElf\\solhaven.xml",
+    "units": [
+      {
+        "code": "AAPE",
+        "source": "registered"
+      },
+      {
+        "code": "APCL",
+        "source": "registered"
+      }
+    ],
+    "buildings": []
+  },
+  "thalassian": {
+    "slug": "thalassian",
+    "name": "Thalassian Empire",
+    "race": "Empire",
+    "source": "F:\\games\\tpe\\Factions\\Empire\\thalassian_empire.xml",
+    "units": [
+      {
+        "code": "AHCX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "registered"
+      },
+      {
+        "code": "AHEX",
+        "source": "registered"
+      },
+      {
+        "code": "AHFX",
+        "source": "registered"
+      },
+      {
+        "code": "AHGB",
+        "source": "registered"
+      },
+      {
+        "code": "AHGI",
+        "source": "race"
+      },
+      {
+        "code": "AHGR",
+        "source": "race"
+      },
+      {
+        "code": "AHGW",
+        "source": "registered"
+      },
+      {
+        "code": "AHHS",
+        "source": "race"
+      },
+      {
+        "code": "AHIX",
+        "source": "race"
+      },
+      {
+        "code": "AHJX",
+        "source": "race"
+      },
+      {
+        "code": "AHMX",
+        "source": "race"
+      },
+      {
+        "code": "APDX",
+        "source": "race"
+      },
+      {
+        "code": "APGX",
+        "source": "race"
+      },
+      {
+        "code": "ATPX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABA",
+        "source": "race"
+      },
+      {
+        "code": "BABN",
+        "source": "race"
+      },
+      {
+        "code": "BEEF",
+        "source": "race"
+      },
+      {
+        "code": "BKP0",
+        "source": "race"
+      },
+      {
+        "code": "BKP1",
+        "source": "race"
+      },
+      {
+        "code": "BKP2",
+        "source": "race"
+      },
+      {
+        "code": "BKP3",
+        "source": "race"
+      },
+      {
+        "code": "BKP4",
+        "source": "race"
+      },
+      {
+        "code": "BPAC",
+        "source": "race"
+      },
+      {
+        "code": "BPBS",
+        "source": "race"
+      },
+      {
+        "code": "BPEM",
+        "source": "race"
+      },
+      {
+        "code": "BPGR",
+        "source": "race"
+      },
+      {
+        "code": "BPLI",
+        "source": "race"
+      },
+      {
+        "code": "BPQM",
+        "source": "race"
+      },
+      {
+        "code": "BPWC",
+        "source": "race"
+      }
+    ]
+  },
+  "theiran": {
+    "slug": "theiran",
+    "name": "Theiran Trollslayers",
+    "race": "Knight",
+    "source": "F:\\games\\tpe\\Factions\\Knight\\theiran_trollslayers.xml",
+    "units": [
+      {
+        "code": "AADB",
+        "source": "multi"
+      },
+      {
+        "code": "ABGX",
+        "source": "registered"
+      },
+      {
+        "code": "AHBX",
+        "source": "race"
+      },
+      {
+        "code": "AHDX",
+        "source": "race"
+      },
+      {
+        "code": "AHEX",
+        "source": "race"
+      },
+      {
+        "code": "AHFX",
+        "source": "race"
+      },
+      {
+        "code": "AHGX",
+        "source": "race"
+      },
+      {
+        "code": "AHI2",
+        "source": "race"
+      },
+      {
+        "code": "AHKX",
+        "source": "race"
+      },
+      {
+        "code": "AHLX",
+        "source": "race"
+      },
+      {
+        "code": "APCM",
+        "source": "race"
+      },
+      {
+        "code": "APMX",
+        "source": "race"
+      },
+      {
+        "code": "ATHX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAGA",
+        "source": "race"
+      },
+      {
+        "code": "BKK0",
+        "source": "race"
+      },
+      {
+        "code": "BKK1",
+        "source": "race"
+      },
+      {
+        "code": "BKK2",
+        "source": "race"
+      },
+      {
+        "code": "BKK3",
+        "source": "race"
+      },
+      {
+        "code": "BKK4",
+        "source": "race"
+      },
+      {
+        "code": "BPCA",
+        "source": "race"
+      },
+      {
+        "code": "BPFL",
+        "source": "race"
+      },
+      {
+        "code": "BPMA",
+        "source": "race"
+      },
+      {
+        "code": "BPSB",
+        "source": "race"
+      },
+      {
+        "code": "BPSM",
+        "source": "race"
+      },
+      {
+        "code": "BPSS",
+        "source": "race"
+      }
+    ]
+  },
+  "tierremar": {
+    "slug": "tierremar",
+    "name": "Tierremar, Land of Eternal Grief",
+    "race": "Dark Elf",
+    "source": "F:\\games\\tpe\\Factions\\DarkElf\\tierremar.xml",
+    "units": [
+      {
+        "code": "AABP",
+        "source": "registered"
+      },
+      {
+        "code": "AAIB",
+        "source": "registered"
+      }
+    ],
+    "buildings": []
+  },
+  "tongu": {
+    "slug": "tongu",
+    "name": "Tongu, the Blessed Haven",
+    "race": "Ssrathi",
+    "source": "F:\\games\\tpe\\Factions\\Ssrathi\\tongu.xml",
+    "units": [
+      {
+        "code": "AADB",
+        "source": "multi"
+      },
+      {
+        "code": "ALBX",
+        "source": "race"
+      },
+      {
+        "code": "ALCX",
+        "source": "race"
+      },
+      {
+        "code": "ALDX",
+        "source": "race"
+      },
+      {
+        "code": "ALEX",
+        "source": "race"
+      },
+      {
+        "code": "ALGX",
+        "source": "race"
+      },
+      {
+        "code": "ALIX",
+        "source": "race"
+      },
+      {
+        "code": "ALMX",
+        "source": "race"
+      },
+      {
+        "code": "ATLX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAKS",
+        "source": "race"
+      },
+      {
+        "code": "BARS",
+        "source": "race"
+      },
+      {
+        "code": "BAWS",
+        "source": "race"
+      },
+      {
+        "code": "BKL0",
+        "source": "race"
+      },
+      {
+        "code": "BKL1",
+        "source": "race"
+      },
+      {
+        "code": "BKL2",
+        "source": "race"
+      },
+      {
+        "code": "BKL3",
+        "source": "race"
+      },
+      {
+        "code": "BKL4",
+        "source": "race"
+      },
+      {
+        "code": "BPCP",
+        "source": "registered"
+      },
+      {
+        "code": "BPHA",
+        "source": "race"
+      },
+      {
+        "code": "BPLP",
+        "source": "race"
+      },
+      {
+        "code": "BPSA",
+        "source": "race"
+      },
+      {
+        "code": "BPYP",
+        "source": "race"
+      },
+      {
+        "code": "BWCT",
+        "source": "race"
+      },
+      {
+        "code": "BWST",
+        "source": "race"
+      }
+    ]
+  },
+  "toragnar": {
+    "slug": "toragnar",
+    "name": "Dark Orcs of Toragnar",
+    "race": "Orc",
+    "source": "F:\\games\\tpe\\Factions\\Orc\\orcsoftoragnar.xml",
+    "units": [
+      {
+        "code": "AAFB",
+        "source": "registered"
+      },
+      {
+        "code": "AAMX",
+        "source": "registered"
+      },
+      {
+        "code": "AANX",
+        "source": "registered"
+      },
+      {
+        "code": "AASX",
+        "source": "registered"
+      },
+      {
+        "code": "AAWY",
+        "source": "registered"
+      },
+      {
+        "code": "ACCO",
+        "source": "registered"
+      },
+      {
+        "code": "AOBX",
+        "source": "race"
+      },
+      {
+        "code": "AOCX",
+        "source": "race"
+      },
+      {
+        "code": "AOGM",
+        "source": "race"
+      },
+      {
+        "code": "AOGX",
+        "source": "race"
+      },
+      {
+        "code": "AOGY",
+        "source": "race"
+      },
+      {
+        "code": "AOIX",
+        "source": "race"
+      },
+      {
+        "code": "AOJX",
+        "source": "race"
+      },
+      {
+        "code": "AOKX",
+        "source": "race"
+      },
+      {
+        "code": "AOMX",
+        "source": "race"
+      },
+      {
+        "code": "AONX",
+        "source": "race"
+      },
+      {
+        "code": "AOOR",
+        "source": "race"
+      },
+      {
+        "code": "AOOX",
+        "source": "race"
+      },
+      {
+        "code": "AOSX",
+        "source": "race"
+      },
+      {
+        "code": "ASDC",
+        "source": "registered"
+      },
+      {
+        "code": "ATOX",
+        "source": "race"
+      },
+      {
+        "code": "AUKX",
+        "source": "registered"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BABP",
+        "source": "race"
+      },
+      {
+        "code": "BABY",
+        "source": "race"
+      },
+      {
+        "code": "BAGT",
+        "source": "race"
+      },
+      {
+        "code": "BASM",
+        "source": "race"
+      },
+      {
+        "code": "BKO0",
+        "source": "race"
+      },
+      {
+        "code": "BKO1",
+        "source": "race"
+      },
+      {
+        "code": "BKO2",
+        "source": "race"
+      },
+      {
+        "code": "BKO3",
+        "source": "race"
+      },
+      {
+        "code": "BKO4",
+        "source": "race"
+      },
+      {
+        "code": "BOWS",
+        "source": "multi"
+      },
+      {
+        "code": "BPOH",
+        "source": "race"
+      },
+      {
+        "code": "BSVP",
+        "source": "race"
+      },
+      {
+        "code": "BWTP",
+        "source": "race"
+      }
+    ]
+  },
+  "trarg": {
+    "slug": "trarg",
+    "name": "Riders of Trarg",
+    "race": "Barbarian",
+    "source": "F:\\games\\tpe\\Factions\\Barbarian\\riders_of_trarg.xml",
+    "units": [
+      {
+        "code": "ABBX",
+        "source": "race"
+      },
+      {
+        "code": "ABCX",
+        "source": "race"
+      },
+      {
+        "code": "ABDX",
+        "source": "race"
+      },
+      {
+        "code": "ABEX",
+        "source": "race"
+      },
+      {
+        "code": "ABGG",
+        "source": "race"
+      },
+      {
+        "code": "ABGX",
+        "source": "race"
+      },
+      {
+        "code": "ABIX",
+        "source": "race"
+      },
+      {
+        "code": "ABMX",
+        "source": "race"
+      },
+      {
+        "code": "ABSG",
+        "source": "race"
+      },
+      {
+        "code": "ATBX",
+        "source": "race"
+      },
+      {
+        "code": "AWFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACA",
+        "source": "race"
+      },
+      {
+        "code": "BACL",
+        "source": "race"
+      },
+      {
+        "code": "BBK0",
+        "source": "race"
+      },
+      {
+        "code": "BBK1",
+        "source": "race"
+      },
+      {
+        "code": "BKB0",
+        "source": "race"
+      },
+      {
+        "code": "BKB1",
+        "source": "race"
+      },
+      {
+        "code": "BKB2",
+        "source": "race"
+      },
+      {
+        "code": "BKB3",
+        "source": "race"
+      },
+      {
+        "code": "BKB4",
+        "source": "race"
+      },
+      {
+        "code": "BPAT",
+        "source": "race"
+      },
+      {
+        "code": "BPCO",
+        "source": "race"
+      },
+      {
+        "code": "BPHU",
+        "source": "race"
+      },
+      {
+        "code": "BPMI",
+        "source": "race"
+      },
+      {
+        "code": "BPST",
+        "source": "race"
+      },
+      {
+        "code": "BPSW",
+        "source": "race"
+      }
+    ]
+  },
+  "trebtlar": {
+    "slug": "trebtlar",
+    "name": "Plaguebearers of Treb T'lar",
+    "race": "Plaguelords",
+    "source": "F:\\games\\tpe\\Factions\\Plaguelords\\plaguebearers.xml",
+    "units": [
+      {
+        "code": "AGAB",
+        "source": "race"
+      },
+      {
+        "code": "AGBP",
+        "source": "race"
+      },
+      {
+        "code": "AGBX",
+        "source": "race"
+      },
+      {
+        "code": "AGBY",
+        "source": "race"
+      },
+      {
+        "code": "AGCR",
+        "source": "race"
+      },
+      {
+        "code": "AGCY",
+        "source": "race"
+      },
+      {
+        "code": "AGFL",
+        "source": "race"
+      },
+      {
+        "code": "AGGP",
+        "source": "race"
+      },
+      {
+        "code": "AGGX",
+        "source": "race"
+      },
+      {
+        "code": "AGGZ",
+        "source": "race"
+      },
+      {
+        "code": "AGHY",
+        "source": "race"
+      },
+      {
+        "code": "AGIA",
+        "source": "race"
+      },
+      {
+        "code": "AGOZ",
+        "source": "race"
+      },
+      {
+        "code": "AGPC",
+        "source": "race"
+      },
+      {
+        "code": "AGPY",
+        "source": "race"
+      },
+      {
+        "code": "AGSL",
+        "source": "race"
+      },
+      {
+        "code": "AGSP",
+        "source": "race"
+      },
+      {
+        "code": "APCE",
+        "source": "race"
+      },
+      {
+        "code": "APCP",
+        "source": "race"
+      },
+      {
+        "code": "ATGX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACP",
+        "source": "race"
+      },
+      {
+        "code": "BATE",
+        "source": "race"
+      },
+      {
+        "code": "BKG0",
+        "source": "race"
+      },
+      {
+        "code": "BKG1",
+        "source": "race"
+      },
+      {
+        "code": "BKG2",
+        "source": "race"
+      },
+      {
+        "code": "BKG3",
+        "source": "race"
+      },
+      {
+        "code": "BKG4",
+        "source": "race"
+      },
+      {
+        "code": "BPBC",
+        "source": "race"
+      },
+      {
+        "code": "BPBI",
+        "source": "race"
+      },
+      {
+        "code": "BPDE",
+        "source": "race"
+      },
+      {
+        "code": "BPFC",
+        "source": "race"
+      },
+      {
+        "code": "BPHC",
+        "source": "race"
+      },
+      {
+        "code": "BPIC",
+        "source": "race"
+      },
+      {
+        "code": "BPIS",
+        "source": "race"
+      },
+      {
+        "code": "BPLB",
+        "source": "race"
+      },
+      {
+        "code": "BPPP",
+        "source": "race"
+      },
+      {
+        "code": "BPPS",
+        "source": "race"
+      },
+      {
+        "code": "BPSP",
+        "source": "race"
+      },
+      {
+        "code": "BWPE",
+        "source": "race"
+      }
+    ]
+  },
+  "twilightwoods": {
+    "slug": "twilightwoods",
+    "name": "Light Elves of Twilight Woods",
+    "race": "Wood Elf",
+    "source": "F:\\games\\tpe\\Factions\\WoodElf\\lightelves.xml",
+    "units": [
+      {
+        "code": "AAPE",
+        "source": "registered"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BCGR",
+        "source": "registered"
+      }
+    ]
+  },
+  "tzicolotl": {
+    "slug": "tzicolotl",
+    "name": "Night Ssrathi of Tzicolotl",
+    "race": "Ssrathi",
+    "source": "F:\\games\\tpe\\Factions\\Ssrathi\\nightssrathioftzicolotl.xml",
+    "units": [
+      {
+        "code": "ALBX",
+        "source": "race"
+      },
+      {
+        "code": "ALCX",
+        "source": "race"
+      },
+      {
+        "code": "ALDX",
+        "source": "race"
+      },
+      {
+        "code": "ALEX",
+        "source": "race"
+      },
+      {
+        "code": "ALGX",
+        "source": "race"
+      },
+      {
+        "code": "ALIX",
+        "source": "race"
+      },
+      {
+        "code": "ALMX",
+        "source": "race"
+      },
+      {
+        "code": "ATLX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAKS",
+        "source": "race"
+      },
+      {
+        "code": "BARS",
+        "source": "race"
+      },
+      {
+        "code": "BAWS",
+        "source": "race"
+      },
+      {
+        "code": "BKL0",
+        "source": "race"
+      },
+      {
+        "code": "BKL1",
+        "source": "race"
+      },
+      {
+        "code": "BKL2",
+        "source": "race"
+      },
+      {
+        "code": "BKL3",
+        "source": "race"
+      },
+      {
+        "code": "BKL4",
+        "source": "race"
+      },
+      {
+        "code": "BPCP",
+        "source": "race"
+      },
+      {
+        "code": "BPHA",
+        "source": "race"
+      },
+      {
+        "code": "BPLP",
+        "source": "race"
+      },
+      {
+        "code": "BPSA",
+        "source": "race"
+      },
+      {
+        "code": "BPYP",
+        "source": "race"
+      },
+      {
+        "code": "BWCT",
+        "source": "race"
+      },
+      {
+        "code": "BWST",
+        "source": "race"
+      }
+    ]
+  },
+  "verkanian": {
+    "slug": "verkanian",
+    "name": "The Verkanian Coalition",
+    "race": "Dark Dwarf",
+    "source": "F:\\games\\tpe\\Factions\\DarkDwarf\\theverkaniancoalition.xml",
+    "units": [
+      {
+        "code": "AADY",
+        "source": "multi"
+      },
+      {
+        "code": "AAEG",
+        "source": "registered"
+      },
+      {
+        "code": "AAGG",
+        "source": "registered"
+      },
+      {
+        "code": "ADGX",
+        "source": "registered"
+      },
+      {
+        "code": "ADI2",
+        "source": "registered"
+      },
+      {
+        "code": "ADIX",
+        "source": "registered"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAHG",
+        "source": "registered"
+      }
+    ]
+  },
+  "vivellius": {
+    "slug": "vivellius",
+    "name": "Sacred Guard of Vivellius Madra",
+    "race": "Fey",
+    "source": "F:\\games\\tpe\\Factions\\Fey\\vivellius.xml",
+    "units": [
+      {
+        "code": "AADB",
+        "source": "multi"
+      },
+      {
+        "code": "AASP",
+        "source": "race"
+      },
+      {
+        "code": "AEXX",
+        "source": "race"
+      },
+      {
+        "code": "AFBX",
+        "source": "race"
+      },
+      {
+        "code": "AFCN",
+        "source": "race"
+      },
+      {
+        "code": "AFGN",
+        "source": "registered"
+      },
+      {
+        "code": "AFGX",
+        "source": "race"
+      },
+      {
+        "code": "AFIX",
+        "source": "race"
+      },
+      {
+        "code": "AFJX",
+        "source": "race"
+      },
+      {
+        "code": "AFMX",
+        "source": "race"
+      },
+      {
+        "code": "AFNX",
+        "source": "race"
+      },
+      {
+        "code": "AHLY",
+        "source": "race"
+      },
+      {
+        "code": "APCG",
+        "source": "race"
+      },
+      {
+        "code": "ATFX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BAUG",
+        "source": "race"
+      },
+      {
+        "code": "BKF0",
+        "source": "race"
+      },
+      {
+        "code": "BKF1",
+        "source": "race"
+      },
+      {
+        "code": "BKF2",
+        "source": "race"
+      },
+      {
+        "code": "BKF3",
+        "source": "race"
+      },
+      {
+        "code": "BKF4",
+        "source": "race"
+      },
+      {
+        "code": "BPFR",
+        "source": "race"
+      },
+      {
+        "code": "BPMP",
+        "source": "race"
+      },
+      {
+        "code": "BPOW",
+        "source": "race"
+      },
+      {
+        "code": "BPRB",
+        "source": "race"
+      },
+      {
+        "code": "BPTM",
+        "source": "race"
+      },
+      {
+        "code": "BPWD",
+        "source": "race"
+      }
+    ]
+  },
+  "whitecouncil": {
+    "slug": "whitecouncil",
+    "name": "The White Council",
+    "race": "High Elf",
+    "source": "F:\\games\\tpe\\Factions\\HighElf\\the_white_council.xml",
+    "units": [
+      {
+        "code": "APGC",
+        "source": "registered"
+      }
+    ],
+    "buildings": []
+  },
+  "yrm": {
+    "slug": "yrm",
+    "name": "Yrm, Stronghold of Sorcery",
+    "race": "Dark Elf",
+    "source": "F:\\games\\tpe\\Factions\\DarkElf\\yrm.xml",
+    "units": [
+      {
+        "code": "AABP",
+        "source": "registered"
+      },
+      {
+        "code": "AADR",
+        "source": "multi"
+      }
+    ],
+    "buildings": []
+  },
+  "zhur": {
+    "slug": "zhur",
+    "name": "Licheguard of Zhur",
+    "race": "Undead",
+    "source": "F:\\games\\tpe\\Factions\\Undead\\licheguard_of_zhur.xml",
+    "units": [
+      {
+        "code": "AADN",
+        "source": "multi"
+      },
+      {
+        "code": "ASPR",
+        "source": "race"
+      },
+      {
+        "code": "ATUX",
+        "source": "race"
+      },
+      {
+        "code": "AUAX",
+        "source": "race"
+      },
+      {
+        "code": "AUBX",
+        "source": "race"
+      },
+      {
+        "code": "AUCX",
+        "source": "race"
+      },
+      {
+        "code": "AUGX",
+        "source": "race"
+      },
+      {
+        "code": "AUIX",
+        "source": "race"
+      },
+      {
+        "code": "AUJX",
+        "source": "race"
+      },
+      {
+        "code": "AUKG",
+        "source": "race"
+      },
+      {
+        "code": "AUKX",
+        "source": "race"
+      },
+      {
+        "code": "AULX",
+        "source": "race"
+      },
+      {
+        "code": "AUMX",
+        "source": "race"
+      },
+      {
+        "code": "AUNX",
+        "source": "race"
+      },
+      {
+        "code": "AUXX",
+        "source": "race"
+      },
+      {
+        "code": "AXXX",
+        "source": "race"
+      }
+    ],
+    "buildings": [
+      {
+        "code": "BACE",
+        "source": "race"
+      },
+      {
+        "code": "BAGR",
+        "source": "race"
+      },
+      {
+        "code": "BAGY",
+        "source": "race"
+      },
+      {
+        "code": "BKC0",
+        "source": "race"
+      },
+      {
+        "code": "BKC1",
+        "source": "race"
+      },
+      {
+        "code": "BKC2",
+        "source": "race"
+      },
+      {
+        "code": "BKC3",
+        "source": "race"
+      },
+      {
+        "code": "BKC4",
+        "source": "race"
+      },
+      {
+        "code": "BKN0",
+        "source": "race"
+      },
+      {
+        "code": "BKN1",
+        "source": "race"
+      },
+      {
+        "code": "BKN2",
+        "source": "race"
+      },
+      {
+        "code": "BKN3",
+        "source": "race"
+      },
+      {
+        "code": "BKN4",
+        "source": "race"
+      },
+      {
+        "code": "BKU0",
+        "source": "race"
+      },
+      {
+        "code": "BKU1",
+        "source": "race"
+      },
+      {
+        "code": "BKU2",
+        "source": "race"
+      },
+      {
+        "code": "BKU3",
+        "source": "race"
+      },
+      {
+        "code": "BKU4",
+        "source": "race"
+      },
+      {
+        "code": "BNCR",
+        "source": "race"
+      },
+      {
+        "code": "BPAS",
+        "source": "race"
+      },
+      {
+        "code": "BPBA",
+        "source": "race"
+      },
+      {
+        "code": "BPBL",
+        "source": "race"
+      },
+      {
+        "code": "BPCC",
+        "source": "race"
+      },
+      {
+        "code": "BPCG",
+        "source": "race"
+      },
+      {
+        "code": "BPDM",
+        "source": "race"
+      },
+      {
+        "code": "BPGS",
+        "source": "race"
+      },
+      {
+        "code": "BPHT",
+        "source": "race"
+      },
+      {
+        "code": "BPLD",
+        "source": "race"
+      },
+      {
+        "code": "BPLL",
+        "source": "race"
+      },
+      {
+        "code": "BPML",
+        "source": "race"
+      },
+      {
+        "code": "BWTI",
+        "source": "race"
+      }
+    ]
+  }
+}

@@ -7,7 +7,7 @@ layout: data
 
 NOTICE! This is still heavily work in progress! Expect bugs. :)
 
-This was last updated for TPE 0.9.2d
+This was last updated for TPE {{< tpe-version >}}
 
 {{< card-powerup code="PBRR" name="Aberration of Oros" description="Allows you to merge one Contaminator, one Gazer and two Ghouls into a Pillar Of Eyes" cost="Unknown" hkey="">}}Plaguelords (Revenants of K'Oulis){{< /card-powerup >}}
 {{< card-powerup code="PABO" name="Abominator Strain" description="Allows you to merge one Slime, one Cyst Hydra and two Ghouls into an Abomination" cost="Unknown" hkey="">}}{{< /card-powerup >}}

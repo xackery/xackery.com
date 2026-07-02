@@ -1,0 +1,63 @@
+{{- $kind := .Get "kind" -}}
+{{- $slug := .Page.File.BaseFileName -}}
+{{- $faction := index .Site.Data.tpe.factions $slug -}}
+{{- $cards := .Site.Data.tpe.cards -}}
+{{- $items := slice -}}
+{{- if eq $kind "building" -}}
+    {{- $items = $faction.buildings -}}
+{{- else -}}
+    {{- $items = $faction.units -}}
+{{- end -}}
+
+{{- if not $faction -}}
+    <p>No generated faction data found for {{ $slug }}.</p>
+{{- else if not $items -}}
+    <p>No generated {{ $kind }} data found for {{ $faction.name }}.</p>
+{{- else -}}
+    <div class="row">
+        {{- range $item := $items -}}
+            {{- $code := upper $item.code -}}
+            {{- $card := index $cards $code -}}
+            {{- if $card -}}
+                {{- if or (and (eq $kind "building") (eq $card.kind "building")) (and (ne $kind "building") (eq $card.kind "army")) -}}
+                    {{- $image := printf "/tpe/portraits/%si_base.webp" (lower $code) -}}
+                    <div class="col-xl-4 col-lg-4 col-md-4 col-sm-6 mb-4" id="{{ $code }}">
+                        <div class="card h-100 bg-faded-light">
+                            <div class="card-body toc">
+                                <div class="flex-container" style="display: flex; align-items: left; justify-content: left;">
+                                    <img src="{{ $image }}" alt="" loading="lazy" style="flex-basis: 10%; max-width: 64px; height: 64px; align-self: left;">
+                                    <div class="spacer" style="flex-basis: 20px"></div>
+                                    <p style="flex-basis:85%; align-self: center">{{ $card.name }}</p>
+                                </div>
+                                <div class="flex-container" style="display: flex;">
+                                    <div class="col-md-4" style="flex-basis: {{ if eq $kind "building" }}50%{{ else }}33.33%{{ end }}; max-width: {{ if eq $kind "building" }}50%{{ else }}33.33%{{ end }};">
+                                        <p class="fs-6 p-01">ID: {{ $code }}</p>
+                                        <p class="fs-6 p-01">Combat: {{ $card.combat }}</p>
+                                        <p class="fs-6 p-01">HP: {{ $card.hp }}</p>
+                                        {{- if ne $kind "building" -}}
+                                            <p class="fs-6 p-01">Speed: {{ $card.speed }}</p>
+                                        {{- end -}}
+                                        <p class="fs-6 p-01">Damage: {{ if $card.max }}{{ $card.max }} {{ $card.type }}{{ else }}None{{ end }}</p>
+                                    </div>
+                                    <div class="col-md-4" style="flex-basis: {{ if eq $kind "building" }}50%{{ else }}33.33%{{ end }}; max-width: {{ if eq $kind "building" }}50%{{ else }}33.33%{{ end }};">
+                                        <p class="fs-6 p-01">Range: {{ $card.range }}</p>
+                                        <p class="fs-6 p-01">Resistance: {{ $card.resistance }}</p>
+                                        <p class="fs-6 p-01">View: {{ $card.view }}</p>
+                                        <p class="fs-6 p-01">Resists: {{ $card.resists }}</p>
+                                    </div>
+                                    {{- if ne $kind "building" -}}
+                                        <div class="col-md-4" style="flex-basis: 33.33%; max-width: 33.33%;">
+                                            <p class="fs-6 p-01">Faction: {{ $faction.name }}</p>
+                                            <p class="fs-6 p-01">Race: {{ $faction.race }}</p>
+                                            <p class="fs-6 p-01">Source: {{ $item.source }}</p>
+                                        </div>
+                                    {{- end -}}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                {{- end -}}
+            {{- end -}}
+        {{- end -}}
+    </div>
+{{- end -}}

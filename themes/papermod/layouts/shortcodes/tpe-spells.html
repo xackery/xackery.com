@@ -1,0 +1,592 @@
+{{- $spellData := .Site.Data.tpe.spells -}}
+{{- $spells := $spellData.spells -}}
+{{- $spellUnlocks := .Site.Data.tpe.spell_unlocks -}}
+{{- $plannerData := dict "spheres" (sort $spellData.spheres "name") "spells" $spells "unlocks" $spellUnlocks.spheres -}}
+<style>
+    .tpe-spell-planner {
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        margin: 1.25rem 0 2rem;
+        overflow: hidden;
+        background: #07090d;
+        color: #f4efe6;
+    }
+    .tpe-spell-planner button {
+        font: inherit;
+    }
+    .tpe-spell-planner__bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: .75rem 1rem;
+        border-bottom: 1px solid rgba(212, 166, 87, .35);
+        background: #111217;
+    }
+    .tpe-spell-planner__total {
+        font-weight: 700;
+        color: #f1c76b;
+        white-space: nowrap;
+    }
+    .tpe-spell-planner__clear {
+        border: 1px solid rgba(241, 199, 107, .5);
+        border-radius: 6px;
+        padding: .3rem .55rem;
+        background: transparent;
+        color: #f4efe6;
+        cursor: pointer;
+    }
+    .tpe-spell-planner__body {
+        display: grid;
+        grid-template-columns: minmax(150px, 210px) minmax(520px, 1fr) minmax(220px, 300px);
+        min-height: 420px;
+    }
+    .tpe-spell-planner__schools {
+        border-right: 1px solid rgba(212, 166, 87, .35);
+        background: #0d1015;
+        padding: .5rem;
+    }
+    .tpe-spell-planner__school {
+        display: block;
+        width: 100%;
+        border: 0;
+        border-radius: 6px;
+        padding: .45rem .55rem;
+        margin: .12rem 0;
+        background: transparent;
+        color: #d8d0c4;
+        cursor: pointer;
+        text-align: left;
+    }
+    .tpe-spell-planner__school:hover,
+    .tpe-spell-planner__school.is-active {
+        background: #241736;
+        color: #fff;
+    }
+    .tpe-spell-planner__school-cost {
+        float: right;
+        color: #f1c76b;
+        font-size: .85em;
+    }
+    .tpe-spell-planner__tree {
+        position: relative;
+        min-height: 420px;
+        background:
+            linear-gradient(rgba(7, 9, 13, .88), rgba(7, 9, 13, .92)),
+            radial-gradient(circle at 55% 30%, rgba(53, 95, 129, .45), transparent 35%),
+            #05070a;
+        overflow: hidden;
+    }
+    .tpe-spell-planner__links {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+    }
+    .tpe-spell-planner__link {
+        stroke: rgba(174, 104, 30, .7);
+        stroke-width: .75;
+        fill: none;
+    }
+    .tpe-spell-planner__node {
+        position: absolute;
+        width: 142px;
+        transform: translate(-50%, -50%);
+        border: 0;
+        background: transparent;
+        color: #f6efe4;
+        cursor: pointer;
+        text-align: left;
+        font-size: .84rem;
+        text-shadow: 0 1px 2px #000;
+    }
+    .tpe-spell-planner__node-inner {
+        display: grid;
+        grid-template-columns: 24px minmax(0, 1fr);
+        gap: .35rem;
+        align-items: center;
+    }
+    .tpe-spell-planner__icon {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+        image-rendering: pixelated;
+    }
+    .tpe-spell-planner__node-text {
+        min-width: 0;
+    }
+    .tpe-spell-planner__name {
+        display: block;
+        font-weight: 700;
+        line-height: 1.1;
+        overflow-wrap: anywhere;
+    }
+    .tpe-spell-planner__unlock {
+        display: flex;
+        align-items: center;
+        gap: .25rem;
+        color: #c9c0b5;
+        font-size: .9em;
+        line-height: 1.1;
+    }
+    .tpe-spell-planner__orb {
+        width: 16px;
+        height: 16px;
+        border: 2px solid #8a8a8a;
+        border-radius: 50%;
+        box-shadow: 0 0 0 1px #000;
+        flex: 0 0 auto;
+    }
+    .tpe-spell-planner__node.is-selected .tpe-spell-planner__orb {
+        border-color: #ffe27a;
+        background: radial-gradient(circle, #ffe27a 0 35%, #5a4215 45%, #111 75%);
+    }
+    .tpe-spell-planner__node:hover .tpe-spell-planner__name,
+    .tpe-spell-planner__node.is-focused .tpe-spell-planner__name {
+        color: #ffe27a;
+    }
+    .tpe-spell-planner__node.is-locked {
+        cursor: not-allowed;
+    }
+    .tpe-spell-planner__node.is-locked:hover .tpe-spell-planner__name,
+    .tpe-spell-planner__node.is-locked.is-focused .tpe-spell-planner__name {
+        color: #f6efe4;
+    }
+    .tpe-spell-planner__details {
+        border-left: 1px solid rgba(212, 166, 87, .35);
+        background: #12071f;
+        padding: 1rem;
+    }
+    .tpe-spell-planner__details h3 {
+        margin: 0 0 .35rem;
+        color: #fff;
+    }
+    .tpe-spell-planner__meta {
+        color: #f1c76b;
+        font-weight: 700;
+        margin-bottom: .65rem;
+    }
+    .tpe-spell-planner__description {
+        margin: 0;
+        color: #f4efe6;
+    }
+    .tpe-spell-planner__unlocks {
+        margin-top: .85rem;
+        padding-top: .75rem;
+        border-top: 1px solid rgba(212, 166, 87, .25);
+        color: #d8d0c4;
+        font-size: .86rem;
+        line-height: 1.35;
+    }
+    .tpe-spell-planner__unlocks strong {
+        color: #f1c76b;
+    }
+    .tpe-spell-planner__unlock-row + .tpe-spell-planner__unlock-row {
+        margin-top: .35rem;
+    }
+    @media (max-width: 900px) {
+        .tpe-spell-planner__body {
+            grid-template-columns: 1fr;
+        }
+        .tpe-spell-planner__schools {
+            border-right: 0;
+            border-bottom: 1px solid rgba(212, 166, 87, .35);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: .2rem;
+        }
+        .tpe-spell-planner__details {
+            border-left: 0;
+            border-top: 1px solid rgba(212, 166, 87, .35);
+        }
+        .tpe-spell-planner__tree {
+            min-height: 360px;
+        }
+        .tpe-spell-planner__node {
+            width: 126px;
+            font-size: .76rem;
+        }
+        .tpe-spell-planner__node-inner {
+            grid-template-columns: 20px minmax(0, 1fr);
+        }
+        .tpe-spell-planner__icon {
+            width: 20px;
+            height: 20px;
+        }
+    }
+</style>
+
+<div class="tpe-spell-planner" data-tpe-spell-planner>
+    <div class="tpe-spell-planner__bar">
+        <div>
+            <strong>Spell Sphere Planner</strong>
+            <span data-tpe-active-school></span>
+        </div>
+        <div>
+            <span class="tpe-spell-planner__total" data-tpe-total>0 AP selected</span>
+            <button class="tpe-spell-planner__clear" type="button" data-tpe-clear>Clear</button>
+        </div>
+    </div>
+    <div class="tpe-spell-planner__body">
+        <div class="tpe-spell-planner__schools" data-tpe-schools></div>
+        <div class="tpe-spell-planner__tree" data-tpe-tree></div>
+        <div class="tpe-spell-planner__details" data-tpe-details></div>
+    </div>
+    <script type="application/json" data-tpe-spell-data>{{ $plannerData | jsonify }}</script>
+</div>
+
+<script>
+(function () {
+    var roots = document.querySelectorAll("[data-tpe-spell-planner]");
+    var positions = {
+        0: [13, 46],
+        1: [27, 26],
+        2: [27, 72],
+        3: [50, 13],
+        4: [50, 36],
+        5: [50, 58],
+        6: [50, 83],
+        7: [73, 26],
+        8: [73, 72],
+        9: [87, 46]
+    };
+    var links = [[0, 1], [0, 2], [1, 3], [1, 4], [2, 5], [2, 6], [3, 7], [4, 7], [5, 8], [6, 8], [7, 9], [8, 9]];
+
+    roots.forEach(function (root) {
+        var payload = JSON.parse(root.querySelector("[data-tpe-spell-data]").textContent);
+        if (typeof payload === "string") {
+            payload = JSON.parse(payload);
+        }
+        function readField(source, lowerName, upperName, fallback) {
+            if (source && Object.prototype.hasOwnProperty.call(source, lowerName)) return source[lowerName];
+            if (source && Object.prototype.hasOwnProperty.call(source, upperName)) return source[upperName];
+            return fallback;
+        }
+        function numberField(source, lowerName, upperName, fallback) {
+            var value = readField(source, lowerName, upperName, fallback);
+            var number = Number(value);
+            return Number.isFinite(number) ? number : fallback;
+        }
+
+        var spheres = (readField(payload, "spheres", "Spheres", []) || []).map(function (sphere) {
+            return {
+                index: numberField(sphere, "index", "Index", 0),
+                name: readField(sphere, "name", "Name", "")
+            };
+        });
+        var spells = (readField(payload, "spells", "Spells", []) || []).map(function (spell) {
+            return {
+                index: numberField(spell, "index", "Index", 0),
+                name: readField(spell, "name", "Name", ""),
+                description: readField(spell, "description", "Description", ""),
+                sphereIndex: numberField(spell, "sphereIndex", "SphereIndex", -1),
+                slot: numberField(spell, "slot", "Slot", 0),
+                apCost: numberField(spell, "apCost", "APCost", 0),
+                manaCost: readField(spell, "manaCost", "ManaCost", ""),
+                resourceCost: readField(spell, "resourceCost", "ResourceCost", ""),
+                icon: readField(spell, "icon", "Icon", ""),
+                hasSpellImage: Boolean(readField(spell, "hasSpellImage", "HasSpellImage", false))
+            };
+        }).filter(function (spell) { return spell.sphereIndex >= 0; });
+        var unlocks = readField(payload, "unlocks", "Unlocks", {}) || {};
+        var selected = new Set();
+        var active = spheres.length ? spheres[0].index : 0;
+        var focused = null;
+
+        function spellsForSphere(index) {
+            return spells.filter(function (spell) { return spell.sphereIndex === index; })
+                .sort(function (a, b) { return (a.slot || 0) - (b.slot || 0); });
+        }
+
+        function selectedCostForSphere(index) {
+            return spellsForSphere(index).reduce(function (total, spell) {
+                return total + (selected.has(spell.index) ? Number(spell.apCost || 0) : 0);
+            }, 0);
+        }
+
+        function totalCost() {
+            return spells.reduce(function (total, spell) {
+                return total + (selected.has(spell.index) ? Number(spell.apCost || 0) : 0);
+            }, 0);
+        }
+
+        function prerequisiteSlots(slot) {
+            return links.filter(function (link) { return link[1] === slot; })
+                .map(function (link) { return link[0]; });
+        }
+
+        function dependentSlots(slot) {
+            return links.filter(function (link) { return link[0] === slot; })
+                .map(function (link) { return link[1]; });
+        }
+
+        function spellForSlot(spellsBySlot, slot) {
+            return spellsBySlot[slot] || null;
+        }
+
+        function canSelectSpell(spell, spellsBySlot) {
+            return prerequisiteSlots(spell.slot || 0).every(function (slot) {
+                var prerequisite = spellForSlot(spellsBySlot, slot);
+                return prerequisite && selected.has(prerequisite.index);
+            });
+        }
+
+        function clearDependentSpells(spell, spellsBySlot) {
+            dependentSlots(spell.slot || 0).forEach(function (slot) {
+                var dependent = spellForSlot(spellsBySlot, slot);
+                if (!dependent || !selected.has(dependent.index)) return;
+                selected.delete(dependent.index);
+                clearDependentSpells(dependent, spellsBySlot);
+            });
+        }
+
+        function renderSchools() {
+            var host = root.querySelector("[data-tpe-schools]");
+            host.innerHTML = "";
+            spheres.forEach(function (sphere) {
+                var button = document.createElement("button");
+                button.type = "button";
+                button.className = "tpe-spell-planner__school" + (sphere.index === active ? " is-active" : "");
+                button.innerHTML = "<span>" + sphere.name + "</span><span class=\"tpe-spell-planner__school-cost\">" + selectedCostForSphere(sphere.index) + "</span>";
+                button.addEventListener("click", function () {
+                    active = sphere.index;
+                    focused = null;
+                    render();
+                });
+                host.appendChild(button);
+            });
+        }
+
+        function renderTree() {
+            var host = root.querySelector("[data-tpe-tree]");
+            var current = spellsForSphere(active);
+            var bySlot = {};
+            current.forEach(function (spell) { bySlot[spell.slot || 0] = spell; });
+            host.innerHTML = "";
+
+            var svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+            svg.setAttribute("class", "tpe-spell-planner__links");
+            svg.setAttribute("viewBox", "0 0 100 100");
+            links.forEach(function (link) {
+                if (!bySlot[link[0]] || !bySlot[link[1]]) return;
+                var from = positions[link[0]];
+                var to = positions[link[1]];
+                var path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+                var mid = (from[0] + to[0]) / 2;
+                path.setAttribute("class", "tpe-spell-planner__link");
+                path.setAttribute("d", "M " + from[0] + " " + from[1] + " H " + mid + " V " + to[1] + " H " + to[0]);
+                svg.appendChild(path);
+            });
+            host.appendChild(svg);
+
+            current.forEach(function (spell) {
+                var pos = positions[spell.slot || 0] || [50, 50];
+                var locked = !selected.has(spell.index) && !canSelectSpell(spell, bySlot);
+                var button = document.createElement("button");
+                button.type = "button";
+                button.className = "tpe-spell-planner__node" + (selected.has(spell.index) ? " is-selected" : "") + (locked ? " is-locked" : "") + (focused && focused.index === spell.index ? " is-focused" : "");
+                button.style.left = pos[0] + "%";
+                button.style.top = pos[1] + "%";
+                button.innerHTML =
+                    "<span class=\"tpe-spell-planner__node-inner\">" +
+                    (spell.hasSpellImage ? "<img class=\"tpe-spell-planner__icon\" src=\"" + spell.icon + "\" alt=\"\" loading=\"lazy\">" : "<span></span>") +
+                    "<span class=\"tpe-spell-planner__node-text\"><span class=\"tpe-spell-planner__name\">" + spell.name + "</span><span class=\"tpe-spell-planner__unlock\"><span class=\"tpe-spell-planner__orb\"></span>Unlock: " + (spell.apCost || 0) + " AP</span></span>" +
+                    "</span>";
+                button.addEventListener("mouseenter", function () {
+                    focused = spell;
+                    renderDetails();
+                });
+                button.addEventListener("focus", function () {
+                    focused = spell;
+                    renderDetails();
+                });
+                button.addEventListener("click", function () {
+                    if (selected.has(spell.index)) {
+                        selected.delete(spell.index);
+                        clearDependentSpells(spell, bySlot);
+                    } else if (canSelectSpell(spell, bySlot)) {
+                        selected.add(spell.index);
+                    } else {
+                        focused = spell;
+                        renderDetails();
+                        return;
+                    }
+                    focused = spell;
+                    render();
+                });
+                host.appendChild(button);
+            });
+        }
+
+        function renderDetails() {
+            var host = root.querySelector("[data-tpe-details]");
+            var spell = focused || spellsForSphere(active)[0];
+            if (!spell) {
+                host.innerHTML = "<h3>No spells</h3>";
+                return;
+            }
+            var unlockInfo = unlocks[String(spell.sphereIndex)] || unlocks[spell.sphereIndex] || {};
+            host.innerHTML =
+                "<h3>" + spell.name + "</h3>" +
+                "<div class=\"tpe-spell-planner__meta\">" +
+                "Unlock: " + (spell.apCost || 0) + " AP" +
+                (spell.manaCost ? " · Mana: " + spell.manaCost : "") +
+                "</div>" +
+                "<p class=\"tpe-spell-planner__description\">" + (spell.description || "") + "</p>" +
+                renderUnlocks(unlockInfo);
+        }
+
+        function renderUnlocks(unlockInfo) {
+            var classes = readField(unlockInfo, "classes", "Classes", []) || [];
+            var races = readField(unlockInfo, "races", "Races", []) || [];
+            var rows = [];
+            if (classes.length) {
+                rows.push("<div class=\"tpe-spell-planner__unlock-row\"><strong>Classes:</strong> " + formatUnlockEntries(classes) + "</div>");
+            }
+            if (races.length) {
+                rows.push("<div class=\"tpe-spell-planner__unlock-row\"><strong>Races:</strong> " + formatUnlockEntries(races) + "</div>");
+            }
+            if (!rows.length) {
+                rows.push("<div class=\"tpe-spell-planner__unlock-row\"><strong>Classes/Races:</strong> None found</div>");
+            }
+            return "<div class=\"tpe-spell-planner__unlocks\"><strong>Unlocked by</strong>" + rows.join("") + "</div>";
+        }
+
+        function formatUnlockEntries(entries) {
+            return entries.map(function (entry) {
+                var name = readField(entry, "name", "Name", "");
+                var availableAt = numberField(entry, "availableAt", "AvailableAt", 1);
+                return name + (availableAt > 1 ? " (level " + availableAt + ")" : "");
+            }).join(", ");
+        }
+
+        function renderTotal() {
+            var total = totalCost();
+            root.querySelector("[data-tpe-total]").textContent = total + " AP selected";
+            var sphere = spheres.find(function (item) { return item.index === active; });
+            root.querySelector("[data-tpe-active-school]").textContent = sphere ? " · " + sphere.name : "";
+        }
+
+        function render() {
+            renderSchools();
+            renderTree();
+            renderDetails();
+            renderTotal();
+        }
+
+        root.querySelector("[data-tpe-clear]").addEventListener("click", function () {
+            selected.clear();
+            focused = null;
+            render();
+        });
+
+        render();
+    });
+})();
+</script>
+
+{{- range $sphere := sort $spellData.spheres "name" -}}
+    <h2 id="{{ anchorize $sphere.name }}">{{ $sphere.name }}</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>School</th>
+                    <th>Tier</th>
+                    <th>Icon</th>
+                    <th>Name</th>
+                    <th>AP</th>
+                    <th>Mana</th>
+                    <th>Resource</th>
+                    <th>Description</th>
+                    <th>Specs</th>
+                    <th>Effects</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{- range where $spells "sphereIndex" $sphere.index -}}
+                    <tr>
+                        <td>{{ .sphere }}</td>
+                        <td>{{ .tier }}</td>
+                        <td>
+                            {{- if .hasSpellImage -}}
+                                <img src="{{ .icon }}" alt="" loading="lazy" style="width: 32px; height: 32px;">
+                            {{- end -}}
+                        </td>
+                        <td>{{ .name }}</td>
+                        <td>{{ .apCost }}</td>
+                        <td>{{ .manaCost }}</td>
+                        <td>{{ .resourceCost }}</td>
+                        <td>{{ .description }}</td>
+                        <td>
+                            {{- with .specs -}}
+                                {{- range . -}}
+                                    <div>{{ . }}</div>
+                                {{- end -}}
+                            {{- end -}}
+                        </td>
+                        <td>
+                            {{- with .effects -}}
+                                {{- range $key, $value := . -}}
+                                    <div>{{ title $key }}: {{ $value }}</div>
+                                {{- end -}}
+                            {{- end -}}
+                        </td>
+                    </tr>
+                {{- end -}}
+            </tbody>
+        </table>
+    </div>
+{{- end -}}
+
+{{- $other := where $spells "sphereIndex" -1 -}}
+{{- if $other -}}
+    <h2 id="other-spells-and-abilities">Other Spells and Abilities</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Icon</th>
+                    <th>Name</th>
+                    <th>Mana</th>
+                    <th>Resource</th>
+                    <th>Description</th>
+                    <th>Specs</th>
+                    <th>Effects</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{- range $other -}}
+                    <tr>
+                        <td>{{ .index }}</td>
+                        <td>
+                            {{- if .hasSpellImage -}}
+                                <img src="{{ .icon }}" alt="" loading="lazy" style="width: 32px; height: 32px;">
+                            {{- end -}}
+                        </td>
+                        <td>{{ .name }}</td>
+                        <td>{{ .manaCost }}</td>
+                        <td>{{ .resourceCost }}</td>
+                        <td>{{ .description }}</td>
+                        <td>
+                            {{- with .specs -}}
+                                {{- range . -}}
+                                    <div>{{ . }}</div>
+                                {{- end -}}
+                            {{- end -}}
+                        </td>
+                        <td>
+                            {{- with .effects -}}
+                                {{- range $key, $value := . -}}
+                                    <div>{{ title $key }}: {{ $value }}</div>
+                                {{- end -}}
+                            {{- end -}}
+                        </td>
+                    </tr>
+                {{- end -}}
+            </tbody>
+        </table>
+    </div>
+{{- end -}}

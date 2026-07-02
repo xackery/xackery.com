@@ -1,0 +1,268 @@
+{
+  "source": "F:\\games\\tpe\\The Protectors.exe",
+  "offset": 43622416,
+  "match": "hero race/class skill table",
+  "spheres": {
+    "0": {
+      "name": "Healing",
+      "classes": [
+        {
+          "name": "Priest",
+          "availableAt": 1
+        },
+        {
+          "name": "Paladin",
+          "availableAt": 3
+        },
+        {
+          "name": "Healer",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "1": {
+      "name": "Summoning",
+      "classes": [
+        {
+          "name": "Warlock",
+          "availableAt": 1
+        },
+        {
+          "name": "Summoner",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "10": {
+      "name": "Poison",
+      "classes": [
+        {
+          "name": "Venomancer",
+          "availableAt": 1
+        },
+        {
+          "name": "Blightlord",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "11": {
+      "name": "Divination",
+      "classes": [
+        {
+          "name": "Bard",
+          "availableAt": 15
+        },
+        {
+          "name": "Priest",
+          "availableAt": 3
+        },
+        {
+          "name": "Sage",
+          "availableAt": 1
+        },
+        {
+          "name": "Inquisitor",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "12": {
+      "name": "Arcane"
+    },
+    "13": {
+      "name": "Chronomancy",
+      "classes": [
+        {
+          "name": "Lichelord",
+          "availableAt": 1
+        },
+        {
+          "name": "Monk",
+          "availableAt": 3
+        },
+        {
+          "name": "Chronomancer",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "14": {
+      "name": "Contagion",
+      "classes": [
+        {
+          "name": "Defiler",
+          "availableAt": 1
+        },
+        {
+          "name": "Blightlord",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "2": {
+      "name": "Nature",
+      "classes": [
+        {
+          "name": "Ranger",
+          "availableAt": 3
+        },
+        {
+          "name": "Druid",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "3": {
+      "name": "Illusion",
+      "classes": [
+        {
+          "name": "Illusionist",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "4": {
+      "name": "Necromancy",
+      "classes": [
+        {
+          "name": "Deathknight",
+          "availableAt": 3
+        },
+        {
+          "name": "Necromancer",
+          "availableAt": 1
+        },
+        {
+          "name": "Lichelord",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "5": {
+      "name": "Pyromancy",
+      "classes": [
+        {
+          "name": "Elementalist",
+          "availableAt": 1
+        },
+        {
+          "name": "Pyromancer",
+          "availableAt": 1
+        },
+        {
+          "name": "Inquisitor",
+          "availableAt": 3
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "6": {
+      "name": "Alchemy",
+      "classes": [
+        {
+          "name": "Tinker",
+          "availableAt": 9
+        },
+        {
+          "name": "Alchemist",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "7": {
+      "name": "Geomancy",
+      "classes": [
+        {
+          "name": "Runemaster",
+          "availableAt": 1
+        },
+        {
+          "name": "Elementalist",
+          "availableAt": 9
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "8": {
+      "name": "Cryomancy",
+      "classes": [
+        {
+          "name": "Elementalist",
+          "availableAt": 1
+        },
+        {
+          "name": "Ice Mage",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    },
+    "9": {
+      "name": "Chaos",
+      "classes": [
+        {
+          "name": "Warlock",
+          "availableAt": 3
+        },
+        {
+          "name": "Shaman",
+          "availableAt": 1
+        },
+        {
+          "name": "Archmage",
+          "availableAt": 1
+        }
+      ]
+    }
+  }
+}
