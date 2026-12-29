@@ -5,7 +5,6 @@ categories: ["7daystodie"]
 tags: ["7daystodie"]
 date: "2020-09-01T23:55:26-07:00"
 description: "Weapon comparison table for 7 days to die"
-menuTitle: ""
 menuTitle: "Weapon comparison"
 ---
 

@@ -4,9 +4,8 @@ title: Making a server in 7 days to die
 weight: 10
 categories: ["7daystodie"]
 tags: ["7daystodie"]
-date: "2022-09-177T00:55:26-07:00"
+date: "2022-09-17T00:55:26-07:00"
 description: "Making a server in 7 days to die"
-menuTitle: ""
 menuTitle: "Making a server"
 ---
 

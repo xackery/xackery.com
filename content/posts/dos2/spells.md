@@ -4,7 +4,6 @@ weight: 1
 categories: ["dos2"]
 date: "2022-08-30T23:55:26-07:00"
 description: "Spell Chart for Divinity Original Sin 2"
-menuTitle: ""
 menuTitle: "Spell Chart"
 ---
 
