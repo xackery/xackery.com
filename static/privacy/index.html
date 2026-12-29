@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How Xackery apps handle local data, optional permissions, sharing, backups and deletion.">
+  <title>Xackery Privacy Policy</title>
+  <style>
+    :root { --ink: #192433; --muted: #47576a; --link: #075c91; --rule: #cdd9e2; --paper: #fff; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #ecf1f6; --muted: #b6c3cf; --link: #8ed4ff; --rule: #394959; --paper: #121920; }
+    }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 1.0625rem/1.65 system-ui, sans-serif; }
+    main { max-width: 44rem; margin: auto; padding: clamp(1.25rem, 5vw, 4rem) 1.25rem 4rem; }
+    header, footer { padding: 1rem 0; color: var(--muted); }
+    header { border-bottom: 1px solid var(--rule); }
+    footer { margin-top: 2.5rem; border-top: 1px solid var(--rule); }
+    h1, h2 { color: var(--ink); line-height: 1.2; letter-spacing: -.025em; }
+    h1 { margin: .3em 0; font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin: 1.8em 0 .6em; font-size: 1.45rem; }
+    p { margin: .8em 0; }
+    a { color: var(--link); text-underline-offset: .2em; overflow-wrap: anywhere; }
+    ul { padding-left: 1.25em; }
+    li + li { margin-top: .8em; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.2rem; font-size: .95rem; }
+    .lead { font-size: 1.18rem; }
+    @media print { nav, footer { display: none; } body { color: black; background: white; } h1, h2 { color: black; break-after: avoid; } }
+  </style>
+</head>
+<body>
+<main id="top">
+  <header>
+    <a href="/">Xackery</a> · Apps
+    <h1>Xackery Privacy Policy</h1>
+    <p>Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+    <nav aria-label="Policy sections">
+      <a href="#data">Data and uses</a>
+      <a href="#health">Health Connect</a>
+      <a href="#sharing">Sharing</a>
+      <a href="#delete">Deletion</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <p class="lead">This policy covers offline apps published by Xackery that link to this page. Your records stay on your device unless you choose to share them or set up an export.</p>
+  <p>These apps work without an account or Internet permission. They contain no advertising or analytics SDKs and send no records, advertising identifiers, analytics or crash reports directly to Xackery. We do not sell your data or use it for advertising. We cannot access or recover records stored only on your device.</p>
+  <p>Each section applies only to features available in your app. You can manage optional permissions in your device settings.</p>
+  <h2 id="data">Optional fitness features</h2>
+  <p>You choose which sensors and optional features to enable. Android may ask for permission when you enable a feature. You can record a workout with only the sensors you choose.</p>
+  <ul>
+    <li><strong>Workouts and activity.</strong> The app saves times, workout types, steps, stride settings, motion sensor readings and intervals. It uses them to estimate distance, speed, cadence and time spent moving or resting. It keeps goal progress, corrections, achievements and historical averages so you can compare sessions.</li>
+    <li><strong>Information you enter.</strong> This includes markers, notes, mood, effort, weather, temperature reactions, stretches, breathing timers and strength sets. Weight lifted, repetitions, difficulty and form feedback help you review training. Some routines can use your past performance and heart rate to adjust future targets.</li>
+    <li><strong>Body measurements.</strong> In Measure, you can log blood pressure, pulse, weight, height and waist measurements. For an optional body composition estimate, the app also stores the assessment result and the male or female reference table you select.</li>
+    <li><strong>Bluetooth heart rate.</strong> With permission, the Sensors screen looks for nearby monitors. Scan results stay in memory. The app saves the connected monitor’s name and Bluetooth address for reconnection. Workout records can include heart rate, beat intervals, sensor contact status and the original heart-rate measurement. These support live readings, goal calculations and recovery trends.</li>
+    <li><strong>Location and environment.</strong> With precise location enabled for a workout, the app uses GPS coordinates and altitude in memory to calculate motion, speed, elevation changes and incline. Current recordings keep derived metrics, accuracy and timing. Older local recordings may contain coordinates. Current exports and backups omit raw route coordinates. Optional pressure readings help estimate elevation changes, and an ambient temperature sensor can record workout conditions.</li>
+    <li><strong>Preferences and reminders.</strong> The app stores settings, schedules, snoozes, marker definitions, chosen sounds and export destinations to apply your choices. Older records may contain profile labels.</li>
+  </ul>
+  <p>With background recording enabled, a workout you start can continue using selected sensors, including GPS, while the screen is locked. Recording continues during detected idle periods. Ending the workout stops workout tracking. The app does not request all-the-time location access. Older Android versions may require location permission to discover Bluetooth devices.</p>
+
+  <h2 id="health">Health Connect</h2>
+  <p>The app requests read access separately for steps and heart rate. It does not write to Health Connect. Other apps and devices you have connected may contribute to these readings.</p>
+  <ul>
+    <li><strong>Steps.</strong> When enabled in Goals, the app reads step counts for daily goals, hourly and monthly reports and optional workout comparisons. It can read source app identifiers to distinguish step sources. Daily goal totals stay on your device. If you enable background access, the app can check progress and send goal alerts while closed. Export step comparison can include the workout-period total in a track export.</li>
+    <li><strong>Heart rate.</strong> When enabled in Sensors, Measure reads daily and hourly heart-rate summaries while that screen is open. These summaries stay in memory and are excluded from recordings, goals and exports. Heart rate recorded directly from a Bluetooth monitor is separate.</li>
+  </ul>
+  <p>Health Connect data is used only for the fitness features described here. You can revoke access in Android’s Health Connect settings. Revoking access stops future reads. Previously saved goal totals remain until you clear them.</p>
+
+  <h2 id="sharing">Who can receive or see data</h2>
+  <ul>
+    <li><strong>File providers and recipients you choose.</strong> The Android file picker lets you save tracks, measurements or a backup to a destination you select. Automatic exports and updates can write to a previously selected destination. A cloud provider may upload or sync those files under its own policy. Anyone with access to that destination or a copy you share may read the data.</li>
+    <li><strong>Android and connected devices.</strong> Android provides sensor, Bluetooth and location services. Your device’s location services may use network assistance. The app communicates locally with your selected heart-rate monitor. Workout details, goals and reminders may appear in notifications, media controls, on the lock screen or on connected devices according to your settings.</li>
+    <li><strong>Home screen widgets.</strong> If you add a widget, your launcher and anyone viewing the screen can see the information it displays, such as goal progress, workout type and elapsed time. Remove the widget to stop displaying these details.</li>
+    <li><strong>Speech services.</strong> If you choose spoken updates, the app passes progress text to your Android text-to-speech engine. It selects a voice advertised as offline. The engine is separate software governed by its provider’s privacy practices. People nearby may hear announcements.</li>
+  </ul>
+
+  <h2>Storage and backups</h2>
+  <p>The app uses Android’s app-private storage. Automatic Android app backup is disabled. Your device lock helps protect access to the app. You can limit notification visibility in Android settings.</p>
+  <p><strong>Exports and backup ZIPs are unencrypted.</strong> A backup can include hidden and archived tracks, detailed sensor readings, notes, health measurements, goal history and preferences. Save it somewhere private. Restore reads the ZIP you select, including compatible backups from earlier installations, and copies data into the new installation. It leaves the original installation and backup file in place.</p>
+
+  <h2 id="delete">Your controls, retention and deletion</h2>
+  <p>Local records have no automatic expiration. Turn off optional features in Sensors, Goals or Export, or revoke permissions in Android settings. Turning off a feature does not erase its history.</p>
+  <ul>
+    <li>Delete individual tracks in Tracker, readings in Measure and reminders in Schedule. Hiding or archiving a track keeps it stored. Daily goal totals are stored separately.</li>
+    <li>To remove all private data for an installation, clear the app’s storage in Android app settings or uninstall it. If you have multiple installations, clear each separately.</li>
+    <li>Delete exported files, backups and synced copies separately wherever you saved them. Removing folder access only stops future writes. Manage original Health Connect records in Health Connect or the app that supplied them.</li>
+  </ul>
+
+  <h2 id="contact">Privacy questions</h2>
+  <p>For a private inquiry, email Xackery using the support address under <strong>App support</strong> on the app’s Google Play listing. For a general question, you can also <a href="https://github.com/xackery/xackery.com/issues">open a public issue on Xackery’s website repository</a>. Please keep health information, recordings and backup files out of public issues.</p>
+  <p>We will post updates to this policy on this page and revise the date above.</p>
+  <footer><a href="#top">Back to top</a></footer>
+</main>
+</body>
+</html>
